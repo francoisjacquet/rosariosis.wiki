@@ -1,4 +1,4 @@
-![RosarioSIS screenshot](http://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot-300x206.png)
+![RosarioSIS screenshot](http://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot.png)
 
 Here is a short presentation of RosarioSIS, module by module:
 
