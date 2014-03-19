@@ -78,3 +78,4 @@ Here is a short presentation of RosarioSIS, module by module:
 - Convert each page to PDF format in order to print it.
 - Export the lists to an Excel spreadsheet.
 - Powerful and customizable student search module.
+- Responsive design: compatible with smartphones and tablets.
