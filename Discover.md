@@ -4,6 +4,7 @@ Here is a short presentation of RosarioSIS, module by module:
 
 **School Setup**
 - Create schools and edit information about your school.
+- Easily add new information fields about your school.
 - Set up the marking periods, school periods and grade levels.
 - Manage and consult the calendar of the school that contains events and student assignments.
 - Create notes and polls to be viewed and taken by the users.
