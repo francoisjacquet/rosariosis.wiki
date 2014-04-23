@@ -21,9 +21,7 @@ Click on Server(1) and Right Click on PostgreSQL Database Server (localhost:5432
 
 Navigate to ``C:\WAMP\apps\PostgreSQL\data`` and open _pg_hba.conf_
 
-Scroll to the bottom of the page. Make sure the  last several lines of this file are EXACTLY as the following:
-
-https://gist.github.com/francoisjacquet/11052047
+Scroll to the bottom of the page. Make sure the  last several lines of this file are EXACTLY as the following: https://gist.github.com/francoisjacquet/11052047
 
 **Step 3:**
 -----------
