@@ -19,7 +19,7 @@ Launch PGAdminIII from the start menu.
 
 Click on Server(1) and Right Click on PostgreSQL Database Server (localhost:5432) and Select Connect to obtain a connection to server and give password. It will connect to Database server.
 
-Navigate to ``C:\wamp\apps\PostgreSQL\data`` and open _pg_hba.conf_
+Navigate to ``C:\WAMP\apps\PostgreSQL\data`` and open _pg_hba.conf_
 
 Scroll to the bottom of the page. Make sure the  last several lines of this file are EXACTLY as the following:
 
