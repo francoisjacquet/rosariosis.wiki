@@ -43,7 +43,7 @@ Copy _libpq.dll_ from ``C:\WAMP\bin\php\phpxxx`` to  ``C:\WAMP\bin\apache\Apache
 
 **Step 5:**
 -----------
-Download latest phpPGAdmin and INSTALL to ``C:\WAMP\apps\phPGAdmin`` (delete the version number)
+Download latest phpPGAdmin and INSTALL to ``C:\WAMP\apps\phpPGAdmin`` (delete the version number)
 
 http://downloads.sourceforge.net/project/phppgadmin/
 
