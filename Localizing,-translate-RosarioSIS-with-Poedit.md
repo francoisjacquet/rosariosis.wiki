@@ -21,11 +21,11 @@ Let's say you have RosarioSIS installed on your computer.
 
 9. Note the bubble icon on the left side of a string indicates there is a _Comment_, generally containing the context or the meaning of the original string.
 
-10. Please consider a few rules when translating: RosarioSIS contains education related vocabulary. Please try to always translate a term the same way. For example, in spanish, _grade_ could be translated as _nota_ or _calificación_. Please choose one of the two terms to keep consistency.
+10. Please consider a few rules when translating: RosarioSIS contains education related vocabulary. Please try to always translate a term the same way. For example, in spanish, _grade_ could be translated as _nota_ or _calificación_. Please choose one of the two terms to keep consistency. Also do not forget to keep the HTML tags intact (``<b></b> <i></i> <BR />``), and the PHP variables (``$variable``) and type specifiers (decimal number ``%d``, string ``%s``) too!
 
+
+Activating your translation in RosarioSIS
 ----------------------------
-
-**Activating your translation in RosarioSIS**
 
 Let's say you have your translation ready.
 
@@ -46,9 +46,14 @@ assets/flags/es_ES.utf8.png
 You will find more flags at this location: http://www.customicondesign.com/free-icons/flag-icon-set/all-in-one-country-flag-icon-set/
 
 
-------------------------------
+Translate the help
+----------------------------
 
-**Submit your translation to the RosarioSIS project**
+The help texts, contained in the file [_Help.php_](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help.php) are translatable to. Simply edit the file with [Notepad++](http://notepad-plus-plus.org/) for example and translate. Then, save it following this example: for a spanish translation, save to _Help_es.php_. Then test if the inline help is displayed in your language. Please keep the HTML tags intact (``<p></p> <i></i>``).
+
+
+Submit your translation to the RosarioSIS project
+----------------------------
 
 Let's say you have your translation working and you would like to share it to the RosarioSIS community.
 
