@@ -13,7 +13,7 @@ Let's say you have RosarioSIS installed on your computer.
 /locale/es_ES.utf8/LC_MESSAGES/rosariosis.po
 ``
 
-6. Open the Catalog -> Properties -> Sources paths
+6. Still in Poedit, open the menu Catalog -> Properties -> Sources paths
 
 7. Verify the Base path is pointing to your RosarioSIS installation.
 
