@@ -1,3 +1,7 @@
+[Take the tour!](http://www.rosariosis.org/RosarioSIS_presentation/#/RosarioSIS)
+
+Below, the good old presentation:
+
 ![RosarioSIS screenshot](http://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot.png?cache=1)
 
 Here is a short presentation of RosarioSIS, module by module:
