@@ -12,4 +12,4 @@ _address_, _students_join_address_, _students_join_people_, _people_join_contact
 Finally, do not forget to update the following sequences with the new IDs:
 _STUDENTS_SEQ_, _ADDRESS_SEQ_, _PEOPLE_SEQ_, _STUDENTS_JOIN_PEOPLE_SEQ_, _PEOPLE_JOIN_CONTACTS_SEQ_, _STUDENT_ENROLLMENT_SEQ_, _STUDENTS_JOIN_ADDRESS_SEQ_
 
-If all the above seems misterious to you, feel free to ask for our [services](http://www.rosariosis.org/services/)
+If all the above seems misterious to you, feel free to ask for our [services](http://www.rosariosis.org/services/).
