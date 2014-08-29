@@ -5,8 +5,8 @@ Moodle 2.6 instructions
 1. Install [Moodle **2.6**](http://download.moodle.org/)
 
 2. Download and install the [Web Service Get Contexts local plugin](https://moodle.org/plugins/view.php?plugin=local_getcontexts)
-	2.1 Extract the _getcontexts/_ folder into Moodle's _local/_ folder
-	2.2 Reload Moodle and click _Upgrade Moodle database now_ in the _Plugins check_ screen
+  2.1 Extract the _getcontexts/_ folder into Moodle's _local/_ folder
+  2.2 Reload Moodle and click _Upgrade Moodle database now_ in the _Plugins check_ screen
 	
 3. Create the [Parent role](https://docs.moodle.org/26/en/Parent_role#Creating_a_new_role) and note down the Parent role ID (the ending part of the URL is _&roleid=10_ where the ID here is 10, when you are on the page _Viewing the definition of role 'Parent'_)
 	
