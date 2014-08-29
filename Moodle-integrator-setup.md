@@ -49,52 +49,6 @@ Moodle 2.6 instructions
 
 		4.4.6 Check _Allow_ for the following capabilities (you can search for them via ``CTRL + F``):
 
-<pre>
-enrol/manual:enrol
-mod/forum:viewdiscussion
-mod/forum:viewqandawithoutposting
-moodle/calendar:manageentries
-moodle/category:viewhiddencategories
-moodle/category:manage
-moodle/cohort:manage
-moodle/cohort:view
-moodle/cohort:assign
-moodle/course:managegroups
-moodle/course:useremail
-moodle/course:viewparticipants
-moodle/course:update
-moodle/course:viewhiddencourses
-moodle/course:view
-moodle/course:create
-moodle/course:visibility
-moodle/course:delete
-moodle/course:manageactivities
-moodle/course:changecategory
-moodle/course:changefullname
-moodle/course:changeshortname
-moodle/course:changeidnumber
-moodle/course:changesummary
-moodle/notes:manage
-moodle/notes:view
-moodle/role:assign
-moodle/user:create
-moodle/user:viewdetails
-moodle/user:viewhiddendetails
-moodle/user:update
-moodle/user:delete
-moodle/site:accessallgroups    
-moodle/site:sendmessage
-moodle/backup:backupcourse
-moodle/backup:backuptargetimport
-moodle/restore:restorecourse
-moodle/restore:restoretargetimport
-moodle/grade:edit
-moodle/grade:manage
-moodle/grade:manageletters
-mod/assign:grade
-webservice/xmlrpc:use
-</pre>
-
 		4.4.7 Create role
 
 	4.5 Assign Web Service role (Administration > Site administration > Users > Permissions > Assign system roles)
@@ -165,3 +119,50 @@ webservice/xmlrpc:use
 
 	
 **If you encounter an error related to the Moodle integrator, please activate the debug mode (Administration > Site administration > Development > Debugging).**
+
+
+<pre>
+enrol/manual:enrol
+mod/forum:viewdiscussion
+mod/forum:viewqandawithoutposting
+moodle/calendar:manageentries
+moodle/category:viewhiddencategories
+moodle/category:manage
+moodle/cohort:manage
+moodle/cohort:view
+moodle/cohort:assign
+moodle/course:managegroups
+moodle/course:useremail
+moodle/course:viewparticipants
+moodle/course:update
+moodle/course:viewhiddencourses
+moodle/course:view
+moodle/course:create
+moodle/course:visibility
+moodle/course:delete
+moodle/course:manageactivities
+moodle/course:changecategory
+moodle/course:changefullname
+moodle/course:changeshortname
+moodle/course:changeidnumber
+moodle/course:changesummary
+moodle/notes:manage
+moodle/notes:view
+moodle/role:assign
+moodle/user:create
+moodle/user:viewdetails
+moodle/user:viewhiddendetails
+moodle/user:update
+moodle/user:delete
+moodle/site:accessallgroups    
+moodle/site:sendmessage
+moodle/backup:backupcourse
+moodle/backup:backuptargetimport
+moodle/restore:restorecourse
+moodle/restore:restoretargetimport
+moodle/grade:edit
+moodle/grade:manage
+moodle/grade:manageletters
+mod/assign:grade
+webservice/xmlrpc:use
+</pre>
