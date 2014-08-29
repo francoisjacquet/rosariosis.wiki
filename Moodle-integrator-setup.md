@@ -2,7 +2,7 @@ Moodle 2.6 instructions
 -----------------------
 
 
-1. Install [Moodle *2.6*](http://download.moodle.org/)
+1. Install [Moodle **2.6**](http://download.moodle.org/)
 
 2. Download and install the [Web Service Get Contexts local plugin](https://moodle.org/plugins/view.php?plugin=local_getcontexts)
 	2.1 Extract the _getcontexts/_ folder into Moodle's _local/_ folder
