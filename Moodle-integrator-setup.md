@@ -47,7 +47,7 @@ Moodle 2.6 instructions
 
 	— 4.4.5 Select _Manager_, _Teacher_, _Student_ & _Parent_ for Allow role assignments
 
-	— 4.4.6 Check _Allow_ for the following capabilities (you can search for them via ``CTRL + F``):
+	— 4.4.6 Check _Allow_ for the following capabilities (you can search for them via ``CTRL + F``): see list at the bottom of page
 
 	— 4.4.7 Create role
 
