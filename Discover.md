@@ -59,9 +59,11 @@ Here is a short presentation of RosarioSIS, module by module:
 - Consult statistics about the students referrals.
 - Configure the discipline form.
 
-**Student Billing**
-- Add and manage student fees and payments.
-- Consult student balance, the daily transactions.
+**Accounting & Student Billing**
+- Manage school incomes & expenses.
+- Manage staff salaries & payments.
+- Manage student fees & payments.
+- Consult student, staff & school balances, the daily transactions.
 - Print statements.
 
 **Food Service**
