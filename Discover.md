@@ -86,3 +86,5 @@ Here is a short presentation of RosarioSIS, module by module:
 - Export the lists to an Excel spreadsheet.
 - Powerful and customizable student search module.
 - Responsive design: compatible with smartphones and tablets.
+
+[Download RosarioSIS](http://www.rosariosis.org/download/)
