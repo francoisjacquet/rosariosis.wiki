@@ -87,4 +87,4 @@ Here is a short presentation of RosarioSIS, module by module:
 - Powerful and customizable student search module.
 - Responsive design: compatible with smartphones and tablets.
 
-[Download RosarioSIS](http://www.rosariosis.org/download/)
+[Download RosarioSIS](http://www.rosariosis.org/download/) or [Ask for our Services](http://www.rosariosis.org/services/)
