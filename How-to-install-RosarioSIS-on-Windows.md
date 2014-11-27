@@ -124,6 +124,8 @@ Copy and paste this link in your browser: ``http://localhost/Rosario/index.php``
  
 Log in with username _admin_ and password _admin_.
 
+RosarioSIS comes with an empty calendar, so the first thing you should do is create a calendar or recreate the Main calendar with school days (in green).
+
 Enjoy!
 
 Don't forget to take a look at: http://www.rosariosis.org/contribute/
