@@ -1,6 +1,6 @@
 Welcome to the RosarioSIS wiki!
 
-Translations: [french / français](http://www.rosariosis.org/) & [spanish / español](http://www.rosariosis.org/)
+Translations: [french / français](http://www.rosariosis.org/fr/) & [spanish / español](http://www.rosariosis.org/es/)
 
 ![RosarioSIS logo](http://www.rosariosis.org/wp-content/uploads/2013/02/rosariosis_logo2half.png)
 
