@@ -1,3 +1,5 @@
+Translations in french & spanish: [Contribuer](http://www.rosariosis.org/fr/contribute/) & [Contribuir](http://www.rosariosis.org/es/contribute/)
+
 You can contribute to the RosarioSIS project in different ways:
 
 - Propose a new translation, by using [Poedit](http://www.poedit.net/) to translate the strings of RosarioSIS. The handbooks, even the [RosarioSIS](http://www.rosariosis.org/) website are waiting your translation too.
