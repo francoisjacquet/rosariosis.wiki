@@ -1,5 +1,7 @@
 Welcome to the RosarioSIS wiki!
 
+Translations: [french / français](http://www.rosariosis.org/) & [spanish / español](http://www.rosariosis.org/)
+
 ![RosarioSIS logo](http://www.rosariosis.org/wp-content/uploads/2013/02/rosariosis_logo2half.png)
 
 **RosarioSIS** is a [free](http://www.fsf.org/) & [Open Source](http://opensource.org/) [**Student Information System**](https://en.wikipedia.org/wiki/Student_information_system) (SIS), also called **School Information System** or **School Management System** (SMS). It is licensed under the [GNU General Public License (GPL) Version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) which means you can use it, modify it and distribute it freely. It is written in [PHP](http://php.net/) and uses a [PostgreSQL](http://www.postgresql.org/) database. It runs as a web application and can be accessed through any computer connected to the internet. Historically, RosarioSIS is a [fork](http://en.wikipedia.org/wiki/Fork_(software_development)) of [Centre/SIS](http://centresis.org/) version 3.0.1. Unlike Centre/SIS and its other forks ([openSIS](http://www.opensis.com/) and [Focus SIS](http://www.focusschoolsoftware.com/)), RosarioSIS is entirely Open Source, that means RosarioSIS will always come with all the modules and translations available!
