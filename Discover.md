@@ -1,3 +1,5 @@
+Translations in french & spanish: [Découvrir](http://www.rosariosis.org/fr/discover/) & [Descubrir](http://www.rosariosis.org/es/discover/)
+
 [Take the tour!](http://www.rosariosis.org/RosarioSIS_presentation/#/RosarioSIS)
 
 Below, the good old presentation:
