@@ -127,7 +127,6 @@ Notes
 -----
 WARNING & LIMITATIONS:
 - The plugin is designed and intended for ONE school only in RosarioSIS.
-- Rollover: roll users and courses only ONCE.
 - If you encounter an error related to the Moodle integrator, please activate the debug mode (Administration > Site administration > Development > Debugging).
 
 
