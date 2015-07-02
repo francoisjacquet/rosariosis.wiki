@@ -1,6 +1,7 @@
 Moodle 2.6+ instructions
 ------------------------
 
+**Warning: a bug related to Moodle 2.9 has been [reported here](https://github.com/francoisjacquet/rosariosis/issues/110)**
 
 1. Install [Moodle **2.6 or higher**](http://download.moodle.org/)
 
@@ -179,5 +180,11 @@ moodle/role:review (if available)
 moodle/grade:view (if available)
 moodle/grade:viewall (if available)
 moodle/grade:viewhidden (if available)
+moodle/comment:view (if available)
+moodle/rating:view (if available)
+report/completion:view (if available)
+mod/data:viewentry (if available)
+enrol/manual:unenrol (if available)
+gradereport/user:view (if available)
 webservice/xmlrpc:use
 </pre>
