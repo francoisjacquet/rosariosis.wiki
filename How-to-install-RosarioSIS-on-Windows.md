@@ -116,6 +116,8 @@ After opening the file, select all its content (CTRL and A) and copy it.
 
 Back to the browser, paste the content in the SQL field.
 
+Uncheck the Paginate Results checkbox.
+
 Click on Execute.
 
 **Step 11:**
