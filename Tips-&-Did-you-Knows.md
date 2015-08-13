@@ -84,10 +84,19 @@ Any module you do not use can be deactivated (_School Setup > School Configurati
 
 If the students already have an **ID** or **number**, RosarioSIS can let you enter it when adding a new student (_Students > Add a Student_).
 
+**Password lost**? You can change the password of any user or student at any time.
+
+Server Administrator
+--------------------
+
 You can upload all the students *photos* at once, directly in the _assets/StudentPhotos/[school_year]/_ folder. Just name the photos this way: _1.jpg_ where 1 is the student ID.
 
 Cliparts and frames can be uploaded to the _assets/ClipArts/_ & _assets/Frames/_ folders to **illustrate Honor Roll** certificates.
 
 Food Service icons can be uploaded to the _assets/FS_icons/_ folder to **illustrate Menu items**.
 
-**Password lost**? You can change the password of any user or student at any time.
+Rebrand RosarioSIS: replace RosarioSIS logo with **your logo**.
+
+   - Copy/paste the default theme (_assets/themes/WPadmin/_ folder)
+   - Go into the new folder and replace the _logo.png_ image file with our logo.
+   - Select the newly created theme as the default theme via the _School Setup > School Configuration_ program.
