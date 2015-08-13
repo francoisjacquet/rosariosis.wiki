@@ -88,4 +88,6 @@ You can upload all the students *photos* at once, directly in the _assets/Studen
 
 Cliparts and frames can be uploaded to the _assets/ClipArts/_ & _assets/Frames/_ folders to **illustrate Honor Roll** certificates.
 
+Food Service icons can be uploaded to the _assets/FS_icons/_ folder to **illustrate Menu items**.
+
 **Password lost**? You can change the password of any user or student at any time.
