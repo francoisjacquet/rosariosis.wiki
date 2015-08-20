@@ -1,4 +1,4 @@
-#Tips & Did you knows for the Administrator, the Teacher, the Student & the Parent
+#Tips & Did you knows for Administrators, Teachers, Students & Parents
 
 Translations in french & spanish: [Astuces & Le saviez-vous](http://www.rosariosis.org/fr/tips-did-you-knows/) & [Trucos & Sabía usted que](http://www.rosariosis.org/es/tips-did-you-knows/)
 
@@ -95,8 +95,4 @@ Cliparts and frames can be uploaded to the _assets/ClipArts/_ & _assets/Frames/_
 
 Food Service icons can be uploaded to the _assets/FS_icons/_ folder to **illustrate Menu items**.
 
-Rebrand RosarioSIS: replace RosarioSIS logo with **your logo**.
-
-   - Copy/paste the default theme (_assets/themes/WPadmin/_ folder)
-   - Go into the new folder and replace the _logo.png_ image file with our logo.
-   - Select the newly created theme as the default theme via the _School Setup > School Configuration_ program.
+Rebrand RosarioSIS: replace RosarioSIS logo with **your logo**. Go into the _assets/themes/WPadmin/_ folder and replace the _logo.png_ image file with our logo.
