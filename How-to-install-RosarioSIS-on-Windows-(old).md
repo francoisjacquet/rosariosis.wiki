@@ -6,7 +6,7 @@ Download latest WAMP Server and INSTALL to ``C:\WAMP``
 
 http://www.wampserver.com/download.php
 
-Note: With WAMP 2.4 **64bits**, the translations (gettext) will not work (see http://php.net/manual/en/function.gettext.php#114058). Prefer the 32bits version.
+Note: With WAMP 2.4 64bits, the translations (gettext) will not work (see http://php.net/manual/en/function.gettext.php#114058). Prefer the **32bits** version.
 
 **Step 2:**
 -----------
