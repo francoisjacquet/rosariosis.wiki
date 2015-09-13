@@ -1,0 +1,118 @@
+Note: Below we are going to open INI, SQL and PHP files. You may want to install [Notepad++](https://notepad-plus-plus.org/) first to get syntax highlighting for these files.
+
+
+# Install Bitnami WAPP stack
+
+Note: The **WAPP** acronym stands for Windows, Apache web server, PHP and PostgreSQL.
+
+Download [Bitnami WAPP stack version 5.4.xx](https://bitnami.com/stack/wapp/installer).
+
+Note: Take care to choose the **5.4.xx version** as the 5.5.xx version of PHP present problems with gettext (the internationalization extension required for translations).
+
+Install:
+
+1. Unmark all components except phpPgAdmin
+
+2. Next, install under the `C:\wappstack` folder
+
+3. Next, change the port to `8080`
+
+4. Next, change the SSL port if necessary
+
+5. Next, enter `root` as postgres password
+
+## Activate the PHP gettext extension
+
+1. Go to `C:\wappstack\php` using the File Explorer
+
+2. Open the `php.ini` file
+
+3. Press `CTRL + F` and search for `gettext`
+
+4. Remove the semicolon on the following line:
+`;extension=php_gettext.dll`
+to get `extension=php_gettext.dll`
+
+5. Save the `php.ini` file
+
+Restart Apache Web Server using the **Bitnami WAPPStack Manager** tool, under _Manage Servers_ tab.
+
+You can now access your local server at [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+
+
+# Install wkhtmltopdf
+
+Download [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html)
+
+Install it under the `C:\wkhtmltopdf\` folder
+
+
+# Install RosarioSIS
+
+Download [RosarioSIS](https://github.com/francoisjacquet/rosariosis/releases)
+
+Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
+
+## Import the database
+
+1. Enter **phpPgAdmin** at [http://127.0.0.1:8080/phppgadmin](http://127.0.0.1:8080/phppgadmin)
+
+2. Click on _PostgreSQL_
+
+3. Connect with username `postgres` and `root` as password
+
+4. Click on _Create database_
+
+5. Name it `rosariosis`
+
+6. Choose `UTF8` as _Encoding_
+
+7. Click _Create_
+
+8. Click `rosariosis` database
+
+9. Click on _SQL_
+
+10. Uncheck _Paginate Results_
+
+11. Go to `C:\wappstack\apache2\htdocs\rosariosis` using the File Explorer
+	
+12. And open the `rosariosis.sql` file
+
+13. Press `CTRL + A` and `CTRL + C` to copy the SQL commands
+
+14. Go back to phpPgAdmin and paste the SQL commands with `CTRL + V` in the text box.
+
+15. Click _Execute_
+
+## Create the configuration file
+
+1. Go to `C:\wappstack\apache2\htdocs\rosariosis` using the File Explorer
+
+2. Copy and paste the `config.inc.sample.php` and rename it to `config.inc.php`
+
+3. Open the `config.inc.php` file and edit as follows:
+```php
+$DatabaseUsername = 'postgres';
+
+$DatabasePassword = 'root';
+
+$DatabaseName = 'rosariosis';
+
+$pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
+
+$wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
+```
+
+5. Save the `config.inc.php` file
+
+Note: For other configuration options, you may refer to the [INSTALL](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL#L33) file.
+
+
+## Enter RosarioSIS
+
+Access RosarioSIS at [http://localhost:8080/rosariosis/](http://localhost:8080/rosariosis/)
+
+Enjoy!
+
+You can continue with the [Quick Setup Guide](http://www.rosariosis.org/quick-setup-guide/).
