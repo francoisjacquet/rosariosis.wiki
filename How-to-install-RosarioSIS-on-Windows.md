@@ -113,6 +113,8 @@ Note: For other configuration options, you may refer to the [INSTALL](https://gi
 
 Access RosarioSIS at [http://localhost:8080/rosariosis/](http://localhost:8080/rosariosis/)
 
+Login with username `admin` and password `admin`.
+
 Enjoy!
 
 You can continue with the [Quick Setup Guide](http://www.rosariosis.org/quick-setup-guide/).
