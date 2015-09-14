@@ -7,7 +7,7 @@ Note: The **WAPP** acronym stands for Windows, Apache web server, PHP and Postgr
 
 Download [Bitnami WAPP stack version 5.4.xx](https://bitnami.com/stack/wapp/installer).
 
-Note: Take care to choose the **5.4.xx version** as the 5.5.xx version of PHP present problems with gettext (the internationalization extension required for translations).
+Note: Be sure to choose the **5.4.xx version** as the 5.5.xx version of PHP present problems with gettext (the internationalization extension required for translations).
 
 Install:
 
