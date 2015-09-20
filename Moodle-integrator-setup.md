@@ -39,7 +39,7 @@ Moodle 2.6+ instructions
 
 	— 3.4.5 Select _Manager_, _Teacher_, _Student_ & _Parent_ for Allow role assignments
 
-	— 3.4.6 Check _Allow_ for the following capabilities (you can search for them via ``CTRL + F``): see list at the bottom of page
+	— 3.4.6 Check _Allow_ for the following capabilities (you can search for them via ``CTRL + F``): see [list at the bottom of page](#capabilities)
 
 	— 3.4.7 Click _Create this role_
 
@@ -120,6 +120,7 @@ WARNING & LIMITATIONS:
 - The plugin is designed and intended for ONE school only in RosarioSIS.
 - If you encounter an error related to the Moodle integrator, please activate the debug mode (Administration > Site administration > Development > Debugging).
 
+##Capabilities
 
 <pre>
 enrol/manual:enrol
