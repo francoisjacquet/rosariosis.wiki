@@ -97,7 +97,7 @@ Moodle 2.6+ instructions
 
 	4.4 Go to School Setup > School Configuration
 	
- 	— 4.4.1 **Note: skip to step 5.6 if you have RosarioSIS version 2.6 or lower** Click _Plugins_
+ 	— 4.4.1 Click _Plugins_
  
  	— 4.4.2 Click _Activate_ on the Moodle plugin line
 
