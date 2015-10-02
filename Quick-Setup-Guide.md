@@ -228,4 +228,17 @@ Then, click the **Choose a Course** link: a new window will pop up. After the Co
 
 Finally, select the Students by checking the checkboxes next to their name and click the **Add Course to Selected Students** button. This will schedule all selected students to that Course Period.
 
+Default users
+-------------
+
+RosarioSIS comes with 4 default users:
+- An administrator: username and password _admin_
+- A teacher: username and password _teacher_
+- A parent: username and password _parent_
+- A student: username and password _student_
+
+You are invited to browse RosarioSIS with these different profiles.
+
+For security reasons, remember to **change the default usernames and passwords**!
+
 ### You have completed RosarioSIS setup and it is now ready for use!
