@@ -98,3 +98,5 @@ Cliparts and frames can be uploaded to the _assets/ClipArts/_ & _assets/Frames/_
 Food Service icons can be uploaded to the _assets/FS_icons/_ folder to **illustrate Menu items**.
 
 Rebrand RosarioSIS: replace RosarioSIS logo with **your logo**. Go to the _assets/themes/WPadmin/_ folder and replace the _logo.png_ image file with your logo.
+
+Cannot install **wkhtmltopdf**? Pages will be output in HTML. Still, you can generate a **PDF** using your browser's Print functionality. In Firefox, go to _File > Print > Print to File_ and select _PDF_ as _Output format_.
