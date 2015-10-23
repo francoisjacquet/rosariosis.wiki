@@ -59,6 +59,8 @@ Easily create parents accounts based on the students contact information and not
 
 Manage more than one school, with shared teachers, all within the same instance of RosarioSIS (_School Setup > Add a School / Copy School_).
 
+You can create **multiple calendars**, each one with its own school days. You can then associate the right calendar to distinct course periods or categories of students.
+
 RosarioSIS can handle a school calendar made of numbered days. For example, with a school week of 3 days (day 1, day 2, day 3).
 
 RosarioSIS is flexible: you can setup the Marking Periods to have 4 semesters and 12 quarters.
