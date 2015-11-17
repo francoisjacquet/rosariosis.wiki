@@ -1,1 +1,0 @@
-[![WikiToLearn](http://www.wikitolearn.org/logobig.png)](http://www.wikitolearn.org/ 'WikiToLearn, collaborative textbooks') Italian, English

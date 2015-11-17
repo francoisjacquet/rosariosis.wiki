@@ -1,0 +1,3 @@
+[![WikiToLearn](http://www.wikitolearn.org/logobig.png)](http://www.wikitolearn.org/ 'WikiToLearn, collaborative textbooks') Italian, English
+
+[![Creative Commons](https://wiki.creativecommons.org/resources/assets/cc.png) Free to Learn Guide/Index of OER Resources](https://wiki.creativecommons.org/wiki/Free_to_Learn_Guide/Index_of_OER_Resources 'Creative Commons, Free to Learn Guide/Index of OER Resources') English
