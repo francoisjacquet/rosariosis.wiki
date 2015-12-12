@@ -5,7 +5,7 @@ Note: Below we are going to open INI, SQL and PHP files. You may want to install
 
 Note: The **WAPP** acronym stands for Windows, Apache web server, PHP and PostgreSQL.
 
-Download [Bitnami WAPP stack version 5.4](www.rosariosis.org/wp-content/uploads/2015/12/bitnami-wappstack-5.4.45-0-windows-installer.exe_rename).
+Download [Bitnami WAPP stack version 5.4](http://www.rosariosis.org/wp-content/uploads/2015/12/bitnami-wappstack-5.4.45-0-windows-installer.exe_rename).
 
 Note: Be sure to rename the file extension to `.exe`.
 
