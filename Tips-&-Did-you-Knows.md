@@ -1,6 +1,6 @@
 #Tips & Did you knows for Administrators, Teachers, Students & Parents
 
-Translations in french & spanish: [Astuces & Le saviez-vous](http://www.rosariosis.org/fr/tips-did-you-knows/) & [Trucos & Sabía usted que](http://www.rosariosis.org/es/tips-did-you-knows/)
+Translations in french & spanish: [Astuces & Le saviez-vous](https://www.rosariosis.org/fr/tips-did-you-knows/) & [Trucos & Sabía usted que](https://www.rosariosis.org/es/tips-did-you-knows/)
 
 Parent:
 -------
