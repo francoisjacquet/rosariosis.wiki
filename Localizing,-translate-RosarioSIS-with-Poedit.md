@@ -49,7 +49,7 @@ You will find more flags at this location: http://www.customicondesign.com/free-
 Translate the help
 ----------------------------
 
-The help texts, contained in the file [_Help.php_](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help.php) are translatable to. Simply edit the file with [Notepad++](http://notepad-plus-plus.org/) for example and translate. Then, save it following this example: for a spanish translation, save to _Help_es.php_. Then test if the inline help is displayed in your language. Please keep the HTML tags intact (``<p></p> <i></i>``).
+The English help texts, contained in the file [_Help_en.php_](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) are translatable to. Simply edit the file with [Notepad++](http://notepad-plus-plus.org/) for example and translate. Then, save it following this example: for a Spanish translation, save to _Help_es.php_. Then test if the inline help is displayed in your language. Please keep the HTML tags intact (``<p></p> <i></i>``).
 
 
 Submit your translation to the RosarioSIS project
@@ -61,4 +61,4 @@ Let's say you have your translation working and you would like to share it to th
 
 2. If not, maybe new strings to translate have been added since then. After installing the new version, _Update_ your translation with Poedit and translate the new strings.
 
-3. Send the files (_rosariosis.po_, _rosariosis.mo_, the flag image) and the name of the locale to the email you will find at http://rosariosis.org/
+3. Send the files (_rosariosis.po_, _rosariosis.mo_, the flag image) and the name of the locale to the email you will find at https://www.rosariosis.org/
