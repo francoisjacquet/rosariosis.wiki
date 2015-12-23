@@ -130,7 +130,7 @@ RosarioSIS comes with an empty calendar, so the first thing you should do is cre
 
 Enjoy!
 
-Don't forget to take a look at: http://www.rosariosis.org/contribute/
+Don't forget to take a look at: https://www.rosariosis.org/contribute/
 
 NOTES
 -----
