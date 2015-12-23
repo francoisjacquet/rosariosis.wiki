@@ -1,21 +1,23 @@
+Spanish: [Guía de Configuración Rápida](https://www.rosariosis.org/es/quick-setup-guide/)
+
 Login to RosarioSIS
 -------------------
 
-![Login to RosarioSIS](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/Login_to_RosarioSIS.png)
+![Login to RosarioSIS](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/Login_to_RosarioSIS.png)
 
 Once RosarioSIS is installed, you can login as an administrator entering `admin` as **Username** and **Password**. If you have not installed RosarioSIS yet, please refer to the RosarioSIS installation directions present in the **[INSTALL](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL)** file.
 
 Handbooks
 ---------
 
-![Resources Handbooks](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Resources_Handbooks.png)
+![Resources Handbooks](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Resources_Handbooks.png)
 
 First, we are going to print / generate the **Administrator Handbook**. You can access this page using the left menu within RosarioSIS and navigating to _Resources > Resources_. Then, click the link associated to **Print Handbook**. To generate the Teacher, Parent or Student Handbooks, simply login using a Teacher, Parent or Student account and repeat the same steps.
 
 School Information
 ------------------
 
-![School Information](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Information.png)
+![School Information](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Information.png)
 
 You can access this page using the left menu within RosarioSIS and navigating to _School Setup > School Information_.
 
@@ -24,7 +26,7 @@ To edit the existing information, click on the texts underlined with dots, they 
 School Configuration
 --------------------
 
-![School Configuration](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Configuration.png)
+![School Configuration](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Configuration.png)
 
 Navigate to _School Setup > School Configuration_ using the menu.
 
@@ -33,7 +35,7 @@ Please consult the **Administrator Handbook** or the **inline Help** for details
 Marking Periods Setup
 ---------------------
 
-![Marking Periods Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Marking_Periods_Setup.png)
+![Marking Periods Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Marking_Periods_Setup.png)
 
 Navigate to _School Setup > Marking Periods_ using the menu. Here you can create as many Semesters and Quarters as you need.
 
@@ -52,22 +54,22 @@ Now we are going to create the school Calendar. Navigate to _School Setup > Cale
 
 Click the **Recreate this calendar** link to recreate the default, empty **Main** calendar.
 
-![School Calendar Recreate Main Calendar](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Calendar_Recreate_Main_Calendar.png)
+![School Calendar Recreate Main Calendar](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Calendar_Recreate_Main_Calendar.png)
 
 Then, select `N/A` in the **Copy Calendar** dropdown list. Give the Calendar a **Title** and mark it as the **Default Calendar for this School**. The system will automatically fill in the **From** and **To** dates with the ones you have entered for the Year in the _Marking Periods_ program. Check the days of the week the school is in session and click the **OK** button to recreate the default calendar.
 
-![School Calendar](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Calendar.png)
+![School Calendar](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Calendar.png)
 
 Now, in the calendar month view, the school days are shown in **green** with check marks and the holidays are displayed in **pink**. If you need to change a school day to a holiday, simply uncheck the checkbox and click the **Save** button. That day is now displayed in pink, a holiday.
 
-![Calendar Event](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Calendar_Event.png)
+![Calendar Event](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Calendar_Event.png)
 
 To add an **Event** to a calendar day, click the **+** icon. Enter the event **Title** and its **Notes** and click the **Save** button. The event will be displayed on both the calendar and the _Portal_ (**Upcoming Events**).
 
 School Periods Setup
 --------------------
 
-![School Periods Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Periods_Setup.png)
+![School Periods Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Periods_Setup.png)
 
 Navigate to _School Setup > Periods_ using the menu. The School Periods define how you will divide a school day into periods of time. Create and setup here all the Periods that are in use in your school.
 
@@ -78,7 +80,7 @@ The **Length (minutes)** option will be used to calculate the students daily att
 Grade Levels Setup
 ------------------
 
-![Grade Levels Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Grade_Levels_Setup.png)
+![Grade Levels Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Grade_Levels_Setup.png)
 
 Navigate to _School Setup > Grade Levels_ using the menu. This program allows you to setup your school's Grade Levels.
 
@@ -87,7 +89,7 @@ The **Next Grade** field lets you define to which Grade Level students will prom
 Attendance Codes Setup
 ----------------------
 
-![Attendance Codes Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Attendance_Codes_Setup.png)
+![Attendance Codes Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Attendance_Codes_Setup.png)
 
 Navigate to _Attendance > Setup > Attendance Codes_ using the menu. Now you can setup the Attendance Codes in use in your school. Click the **Save** button when you are done.
 
@@ -98,13 +100,13 @@ Do not forget to set the **State Code** value for each Attendance Code.
 Report Card Grades Setup
 ------------------------
 
-![Report Card Grades Main Grading Scale Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Grades_Main_Grading_Scale_Setup.png)
+![Report Card Grades Main Grading Scale Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Grades_Main_Grading_Scale_Setup.png)
 
 Navigate to _Grades > Setup > Grading Scales_ using the menu.
 
 Enter the **+** icon tab to setup the **Main** Grading Scale: namely, the **Scale Value** and the minimum Grade Point Averages to qualify for Honor Roll. When you are done, click the **Save** button and go back to the **Main** Grading Scale tab.
 
-![Report Card Grades Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Grades_Setup.png)
+![Report Card Grades Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Grades_Setup.png)
 
 Enter the letter grade in the **Title** field.
 
@@ -115,7 +117,7 @@ Enter the weighted grade value in the **GPA Value** field corresponding to each 
 Report Card Comments Setup
 --------------------------
 
-![Report Card Comments Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Comments_Setup.png)
+![Report Card Comments Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Comments_Setup.png)
 
 Navigate to _Grades > Setup > Report Card Comments_ using the menu. The Report Card Comments are the comments that teachers can use when entering the final report card grades.
 
@@ -124,7 +126,7 @@ Fill in the **General** comments and click the **Save** button. After creating c
 Student Enrollment Codes Setup
 ------------------------------
 
-![Student Enrollment Codes Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Student_Enrollment_Codes_Setup.png)
+![Student Enrollment Codes Setup](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Student_Enrollment_Codes_Setup.png)
 
 Navigate to _Students > Setup > Enrollment Codes_ using the menu.
 
@@ -133,7 +135,7 @@ The Enrollment Codes are used to add or drop a student from a school. They are d
 Portal Notes
 ------------
 
-![Portal Notes](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Portal_Notes.png)
+![Portal Notes](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Portal_Notes.png)
 
 Navigate to _School Setup > Portal Notes_ using the menu. The Portal Notes are a messaging system. Using this program you can create text messages that will be published on the _Portal_ of the user.
 
@@ -144,7 +146,7 @@ You can write a note visible to **Students** or **Parents** or **Teachers** or *
 Add Users
 ---------
 
-![Add Users](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Add_Users.png)
+![Add Users](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Add_Users.png)
 
 Now we are going to add teachers in the system. Navigate to _Users > Add a User_ using the menu.
 
@@ -153,7 +155,7 @@ Fill in the **General Info** form and select `Teacher` in the **User Profile** d
 Create Courses
 --------------
 
-![Create Courses](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Create_Courses.png)
+![Create Courses](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Create_Courses.png)
 
 Next, we are going to create the Subjects, Courses and Course Periods. Navigate to _Scheduling > Courses_ using the menu.
 
@@ -161,7 +163,7 @@ You can create as many Subjects as you need. First click on the **+** icon, then
 
 Select any Subject and click on the **+** icon to create a Course within the Subject. You can create as many Courses as you need.
 
-![Create Course Periods](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Create_Course_Periods.png)
+![Create Course Periods](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Create_Course_Periods.png)
 
 Select any Course and click on the **+** icon to create a Course Period (also known as _Course Section_) within the Course.
 
@@ -178,7 +180,7 @@ You must fill in the **Credits** field for the transcripts to show the earned cr
 Add Students
 ------------
 
-![Add Students](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Add_Students.png)
+![Add Students](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Add_Students.png)
 
 Navigate to _Students > Add a Student_ using the menu.
 
@@ -187,7 +189,7 @@ Fill in the **General Info** and the **Enrollment Record** forms and click the *
 Add Custom Fields
 --------------------
 
-![Add Custom Fields](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Add_Custom_Fields.png)
+![Add Custom Fields](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Add_Custom_Fields.png)
 
 RosarioSIS provides a set of predetermined fields for student demographic records. You can create Custom Fields to record additional information by navigating to _Students > Setup > Student Fields_.
 
@@ -206,13 +208,13 @@ Scheduling student is the last step to complete before the school is ready for o
 
 To schedule a single student, navigate to _Scheduling > Student Schedule_ using the menu.
 
-![Schedule Students Find a Student](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Find_a_Student.png)
+![Schedule Students Find a Student](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Find_a_Student.png)
 
 First, select the student using the **Find a Student** form.
 
-![Schedule Students Add a Course](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Add_a_Course.png)
+![Schedule Students Add a Course](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Add_a_Course.png)
 
-![Schedule Students Select Course Period](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Select_Course_Period.png)
+![Schedule Students Select Course Period](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Select_Course_Period.png)
 
 Then, click the **Add a Course** link: a new window will pop up. Select the Subject, Course and finally the Course Period to add for that student.
 
@@ -222,7 +224,7 @@ To schedule many students at once, navigate to _Scheduling > Group Schedule_ usi
 
 First, select the students using the **Find a Student** form.
 
-![Schedule Students Group Schedule](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Group_Schedule.png)
+![Schedule Students Group Schedule](https://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Schedule_Students_Group_Schedule.png)
 
 Then, click the **Choose a Course** link: a new window will pop up. After the Course Period is selected, select the **Start Date** you want the students to begin the class on. Select the right **Marking Period** in the dropdown list.
 
