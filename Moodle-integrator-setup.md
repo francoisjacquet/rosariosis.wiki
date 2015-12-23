@@ -3,7 +3,7 @@ Moodle 2.6+ instructions
 
 **Warning: a bug related to Moodle 2.9 has been [reported here](https://tracker.moodle.org/browse/MDL-50759), it has been fixed in version 2.9.2+**
 
-1. Install [Moodle **2.6 or higher**](http://download.moodle.org/)
+1. Install [Moodle **2.6 or higher**](https://download.moodle.org/)
 
 
 2. Create the [Parent role](https://docs.moodle.org/26/en/Parent_role#Creating_a_new_role) and note down the Parent role ID (the ending part of the URL is _&roleid=9_ where the ID here is 9, when you are on the page _Viewing the definition of role 'Parent'_)
