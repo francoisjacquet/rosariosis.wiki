@@ -1,10 +1,10 @@
-Translations in french & spanish: [Découvrir](http://www.rosariosis.org/fr/discover/) & [Descubrir](http://www.rosariosis.org/es/discover/)
+Translations in french & spanish: [Découvrir](https://www.rosariosis.org/fr/discover/) & [Descubrir](https://www.rosariosis.org/es/discover/)
 
-[Take the tour!](http://www.rosariosis.org/RosarioSIS_presentation/#/RosarioSIS)
+[Take the tour!](https://www.rosariosis.org/RosarioSIS_presentation/#/RosarioSIS)
 
 Below, the good old presentation:
 
-![RosarioSIS screenshot](http://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot.png?cache=1)
+![RosarioSIS screenshot](https://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot.png?cache=1)
 
 Here is a short presentation of RosarioSIS, module by module:
 
@@ -15,6 +15,7 @@ Here is a short presentation of RosarioSIS, module by module:
 - Manage and consult the calendar of the school that contains events and student assignments.
 - Create notes and polls to be viewed and taken by the users.
 - Configure the modules and the program.
+- Rollover: roll data to the next school year.
 
 **Students**
 - Add new students and edit information about your students (enrollment, demographic information, photo, addresses and contacts, medical follow-up).
@@ -89,4 +90,4 @@ Here is a short presentation of RosarioSIS, module by module:
 - Powerful and customizable student search module.
 - Responsive design: compatible with smartphones and tablets.
 
-[Download RosarioSIS](http://www.rosariosis.org/download/) or [Ask for our Services](http://www.rosariosis.org/services/)
+[Download RosarioSIS](https://www.rosariosis.org/download/) or [Ask for our Services](https://www.rosariosis.org/services/)
