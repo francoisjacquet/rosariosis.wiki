@@ -90,6 +90,12 @@ If the students already have an **ID** or **number**, RosarioSIS can let you ent
 
 **Password lost**? You can change the password of any user or student at any time.
 
+Requisites to generate **Report Cards**:
+
+- Each course period must be associated to a grading scale (see _Scheduling > Courses > Course Periods options_).
+- Teachers must post final grades (see _Grades > Input Final Grades_). To calculate the final grade as the assignment grades average, click the "Get Gradebook Grades" link.
+- Teachers are allowed to post final grades within specific dates (see _School Setup > Marking Periods_).
+
 Server Administrator
 --------------------
 
