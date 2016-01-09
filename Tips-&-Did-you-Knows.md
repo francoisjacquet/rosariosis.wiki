@@ -96,6 +96,11 @@ Requisites to generate **Report Cards**:
 - Teachers must post final grades (see _Grades > Input Final Grades_). To calculate the final grade as the assignment grades average, click the "Get Gradebook Grades" link.
 - Teachers are allowed to post final grades within specific dates (see _School Setup > Marking Periods_).
 
+**Students Rollover** is based on:
+
+- Rolling / Retention Options (see _Students > Student Info > General Info_ tab)
+- Next Grade (see _School Setup > Grade Levels > Next Grade_ column)
+
 Server Administrator
 --------------------
 
