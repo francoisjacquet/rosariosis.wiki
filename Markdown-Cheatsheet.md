@@ -332,19 +332,17 @@ Underscores
 <a name="lines"/>
 ## Line Breaks
 
-My basic recommendation for learning how line breaks work is to experiment and discover -- hit &lt;Enter&gt; once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. "Markdown Preview" is your friend. 
+My basic recommendation for learning how line breaks work is to experiment and discover -- hit &lt;Enter&gt; once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. The "Preview" button is your friend. 
 
 Here are some things to try out:
-
-(In this example, leading and trailing spaces are shown with with dots: ⋅)
 
 ```
 Here's a line for us to start with.
 
 This line is separated from the one above by two newlines, so it will be a *separate paragraph*.
 
-This line is also a separate paragraph, but...⋅⋅
-This line is separated by two spaces and a single newline, so it's a separate line in the *same paragraph*.
+This line is also a separate paragraph, but...
+This line is only separated by a single newline, so it's a separate line in the *same paragraph*.
 ```
 
 Here's a line for us to start with.
@@ -352,7 +350,9 @@ Here's a line for us to start with.
 This line is separated from the one above by two newlines, so it will be a *separate paragraph*.
 
 This line is also begins a separate paragraph, but...  
-This line is separated by two spaces and a single newline, so it's a separate line in the *same paragraph*.
+This line is only separated by a single newline, so it's a separate line in the *same paragraph*.
+
+(Technical note: *RosarioSIS* uses Github Flavored Markdown line breaks, so there's no need to use MD's two-space line breaks.)
 
 <a name="videos"/>
 ## Youtube videos
