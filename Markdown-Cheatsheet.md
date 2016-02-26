@@ -371,4 +371,8 @@ Or, in pure Markdown, but losing the image sizing and border:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 ```
 
-Cheatsheet adapted for RosarioSIS from original by Adam Pritchard
+---
+
+License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)
+
+Cheatsheet adapted for RosarioSIS from [original by Adam Pritchard](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
