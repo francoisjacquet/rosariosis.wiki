@@ -4,7 +4,7 @@ Translations in french & spanish: [Découvrir](https://www.rosariosis.org/fr/dis
 
 Below, the good old presentation:
 
-![RosarioSIS screenshot](https://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot.png?cache=1)
+![RosarioSIS screenshot](http://www.rosariosis.org/wp-content/uploads/2013/06/rosariosis_screenshot.png)
 
 Here is a short presentation of RosarioSIS, module by module:
 
