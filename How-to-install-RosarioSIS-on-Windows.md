@@ -106,7 +106,7 @@ $wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
 
 5. Save the `config.inc.php` file
 
-Note: For other configuration options, you may refer to the [INSTALL](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL#L33) file.
+Note: For other configuration options, you may refer to the [INSTALL.md](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL.md#optional-variables) file.
 
 
 ## Enter RosarioSIS
