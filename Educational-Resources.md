@@ -2,6 +2,10 @@
 
 [![Creative Commons](https://wiki.creativecommons.org/resources/assets/cc.png) Free to Learn Guide/Index of OER Resources](https://wiki.creativecommons.org/wiki/Free_to_Learn_Guide/Index_of_OER_Resources 'Creative Commons, Free to Learn Guide/Index of OER Resources') English
 
+
+[![Feedbooks](http://blog.feedbooks.com/fr/wp-content/uploads/2012/02/logo_feedbooks.png) Public domain ebooks](http://www.feedbooks.com/publicdomain
+ 'Feedbooks, Public domain ebooks') English, German, Italian, Spanish
+
 [![Apuntes MareaVerde](http://www.apuntesmareaverde.org.es/com/Marea_Verde2.png) Textos Marea Verde](http://www.apuntesmareaverde.org.es/) Spanish
 
 [![Sésamath](http://1.bp.blogspot.com/-ZMkRo1iX7mM/VFtWOB_DoxI/AAAAAAAABVw/mup3hjYl7Dw/s1600/Sesamath.jpg) Sésamath, les Mathématiques pour tous](http://www.sesamath.net/) French
