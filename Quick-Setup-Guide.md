@@ -104,7 +104,7 @@ Report Card Grades Setup
 
 Navigate to _Grades > Setup > Grading Scales_ using the menu.
 
-Enter the **+** icon tab to setup the **Main** Grading Scale: namely, the **Scale Value** and the minimum Grade Point Averages to qualify for Honor Roll. When you are done, click the **Save** button and go back to the **Main** Grading Scale tab.
+Enter the **+** icon tab to setup the **Main** Grading Scale: namely, the **Scale Value**, the **Minimum Passing Grade** to earn credits, and the minimum Grade Point Averages to qualify for Honor Roll. When you are done, click the **Save** button and go back to the **Main** Grading Scale tab.
 
 ![Report Card Grades Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Report_Card_Grades_Setup.png)
 
