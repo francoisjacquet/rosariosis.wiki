@@ -1,7 +1,7 @@
 Moodle 2.6+ instructions
 ------------------------
 
-**Warning: a bug related to Moodle 2.9 has been [reported here](https://tracker.moodle.org/browse/MDL-50759), it has been fixed in version 2.9.2+**
+**Warning: a bug related to Moodle 3.1 has been [reported here](https://tracker.moodle.org/browse/MDL-54808), prefer an older version.**
 
 1. Install [Moodle **2.6 or higher**](https://download.moodle.org/)
 
