@@ -1,7 +1,7 @@
 Moodle 2.6+ instructions
 ------------------------
 
-**Warning: a bug related to Moodle 3.1 has been [reported here](https://tracker.moodle.org/browse/MDL-54808), prefer an older version.**
+**Warning: a bug related to Moodle 3.1 has been [reported here](https://tracker.moodle.org/browse/MDL-54808), it is fixed in RosarioSIS 2.9.3+.**
 
 1. Install [Moodle **2.6 or higher**](https://download.moodle.org/)
 
@@ -39,7 +39,7 @@ Moodle 2.6+ instructions
 
 	— 3.4.5 Select _Manager_, _Teacher_, _Student_ & _Parent_ for Allow role assignments
 
-	— 3.4.6 Check _Allow_ for the following capabilities (you can search for them via ``CTRL + F``): see [list at the bottom of page](#capabilities)
+	— 3.4.6 Check _Allow_ for the following capabilities (you can find them using ``CTRL + F``): see [list at the bottom of page](#capabilities)
 
 	— 3.4.7 Click _Create this role_
 
@@ -89,29 +89,23 @@ Moodle 2.6+ instructions
 
 4. Configure RosarioSIS
 
-	4.1 Login to RosarioSIS and go to Students > Student Fields > General Info
-
-	4.2 Click the *+* icon, enter _email_ as the Field Name, select _Text_ for Data Type and click _Save_
-
-	4.3 Note down the RosarioSIS Student email field ID. When you point on the email field link in the Student Fields list (the ending part of the URL is ``&id=2`` where the ID here is 2).
-
-	4.4 Go to School Setup > School Configuration
+	4.1 Go to School Setup > School Configuration
 	
- 	— 4.4.1 Click _Plugins_
+ 	— 4.1.1 Click _Plugins_
  
- 	— 4.4.2 Click _Activate_ on the Moodle plugin line
+ 	— 4.1.2 Click _Activate_ on the Moodle plugin line
 
-	— 4.4.3 Click _Configure_ on the Moodle plugin line
+	— 4.1.3 Click _Configure_ on the Moodle plugin line
 
-	4.5 Enter the Moodle URL (internet address you use to access Moodle)
+	4.2 Enter the Moodle URL (internet address you use to access Moodle)
 
-	4.6 Enter the Moodle Token (cf. step 3.9.3)
+	4.3 Enter the Moodle Token (cf. step 3.9.3)
 
-	4.7 Enter the RosarioSIS Student email field ID (cf. step 4.3)
+	4.4 Select the RosarioSIS Student email field (you can create a new Student Field (_Text_ type) by going to Students > Student Fields > General Info)
 
-	4.8 Enter the Moodle Parent role ID (cf. step 2)
+	4.5 Enter the Moodle Parent role ID (cf. step 2)
 
-	4.9 Click _Save_
+	4.6 Click _Save_
 
 
 Notes
