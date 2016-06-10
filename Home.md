@@ -16,4 +16,4 @@ Translations: [french / français](https://www.rosariosis.org/fr/) & [spanish / 
 
 * [**Tips** & Did you Knows](https://github.com/francoisjacquet/rosariosis/wiki/Tips-&-Did-you-Knows)
 
-* [**Moodle** integrator setup](https://github.com/francoisjacquet/rosariosis/wiki/Tips-&-Did-you-Knows)
+* [**Moodle** integrator setup](https://github.com/francoisjacquet/rosariosis/wiki/Moodle-integrator-setup)
