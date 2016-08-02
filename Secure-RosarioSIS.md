@@ -37,10 +37,14 @@ session.use_strict_mode = 1
 session.hash_function = sha256
 </pre>
 
-Finally, and more generally, here is a good set of Apache rules to block attacks: [**5G Blacklist 2013**](http://perishablepress.com/5g-blacklist-2013/)
+# Resources
+
+Here is a good set of Apache rules to block attacks: [**5G Blacklist 2013**](http://perishablepress.com/5g-blacklist-2013/)
 
 However, you should remove this line for RosarioSIS to work:
 
 ``
 RewriteCond %{QUERY_STRING} (\\|\.\./|`|=\'$|=%27$) [NC,OR]
 ``
+
+[WebSecTools](https://websectools.com/), protect your website.
