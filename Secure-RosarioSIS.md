@@ -48,3 +48,5 @@ RewriteCond %{QUERY_STRING} (\\|\.\./|`|=\'$|=%27$) [NC,OR]
 ``
 
 [WebSecTools](https://websectools.com/), protect your website.
+
+[Mozilla Observatory](https://observatory.mozilla.org/), test your server security.
