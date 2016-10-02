@@ -186,6 +186,8 @@ Navigate to _Students > Add a Student_ using the menu.
 
 Fill in the **General Info** and the **Enrollment Record** forms and click the **Save** button. Now you are able to navigate to the other tabs and enter, for example, the student contacts and addresses.
 
+To import a student database from a **CSV or Excel file**, you can use the [Students Import module](https://www.rosariosis.org/students-import-module/) (add-on).
+
 Add Custom Fields
 --------------------
 
