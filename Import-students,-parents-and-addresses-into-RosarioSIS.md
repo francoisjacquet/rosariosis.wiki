@@ -1,6 +1,6 @@
-There is no tool to automatically import data from an external source into RosarioSIS database.
+To import a students database from a **CSV or Excel file**, you can use the [Students Import module](https://www.rosariosis.org/students-import-module/).
 
-If you plan to import a students database into RosarioSIS database, here are the tables you should insert into:
+If you plan to **manually** import a students database into RosarioSIS, here are the tables you should insert into:
 _students_, _student_enrollment_
 
 If you will use the Food Service module, do not forget the following two tables:
@@ -12,4 +12,4 @@ _address_, _students_join_address_, _students_join_people_, _people_join_contact
 Finally, do not forget to update the following sequences with the new IDs:
 _STUDENTS_SEQ_, _ADDRESS_SEQ_, _PEOPLE_SEQ_, _STUDENTS_JOIN_PEOPLE_SEQ_, _PEOPLE_JOIN_CONTACTS_SEQ_, _STUDENT_ENROLLMENT_SEQ_, _STUDENTS_JOIN_ADDRESS_SEQ_
 
-If all the above looks mysterious to you, feel free to ask for our [import services](https://www.rosariosis.org/services/).
+If the Students Import module does not fit (other file format, formatting...), and the above looks mysterious to you, feel free to ask for our [custom import service](https://www.rosariosis.org/services/).
