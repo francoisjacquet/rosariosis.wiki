@@ -19,24 +19,26 @@ Your (shared) hosting provider should provide you with PostgreSQL databases. Che
 
    ![PostgreSQL Database Wizard](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/1_cPanel_PostgreSQL_databases_menu.png)
 
-3. Name the database, for example: "sisdb". Note the _complete_ name down (for example `rosario_sisdb`).
+3. Create the database, for example: "sisdb". Note the _complete_ name down (for example `rosario_sisdb`). Click "Create Database".
 
-4. Create a database user, for example: "sisuser", and set a password. Note the _complete_ username (for example `rosario_sisuser`) and password down.
+4. Create a database user, for example: "sisuser", and set a password. Note the _complete_ username (for example `rosario_sisuser`) and password down. Click "Create User".
 
-5. Return to cPanel Home and enter **phpPgAdmin**.
+5. Add a User to the Database. Click "Submit".
+
+6. Return to cPanel Home and enter **phpPgAdmin**.
 
    ![phpPgAdmin](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/1_cPanel_PostgreSQL_databases_menu.png)
 
-6. Click on the database "sisdb" (for example `rosario_sisdb`).
+7. Click on the database "sisdb" (for example `rosario_sisdb`).
 
-7. Then click on the "SQL" button and uncheck "Paginate results".
+8. Then click on the "SQL" button and uncheck "Paginate results".
 
    ![phpPgAdmin SQL tab Paginate results](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/4_phpPgAdmin_SQL_tab.png)
 
 
-8. Now, go back to where you extracted RosarioSIS files. Double click on the `rosariosis.sql` file to open it. Press `CTRL` + `A` to select all its content. Press `CTRL` + `C` to copy it.
+9. Now, go back to where you extracted RosarioSIS files. Double click on the `rosariosis.sql` file to open it. Press `CTRL` + `A` to select all its content. Press `CTRL` + `C` to copy it.
 
-9. Now, go back to the "SQL" tab in phpPgAdmin. Paste the `rosariosis.sql` file content in the textarea box by pressing `CTRL` + `V`. Then click the "Execute" button.
+10. Now, go back to the "SQL" tab in phpPgAdmin. Paste the `rosariosis.sql` file content in the textarea box by pressing `CTRL` + `V`. Then click the "Execute" button.
 
    ![phpPgAdmin SQL tab Paste rosariosis.sql](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/5_phpPgAdmin_SQL_tab.png)
 
