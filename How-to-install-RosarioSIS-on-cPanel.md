@@ -45,7 +45,7 @@ Your (shared) hosting provider should provide you with PostgreSQL databases. Che
 
 ## Generate the configuration file
 
-5. Now, go back to where you extracted RosarioSIS files. Copy and paste the `config.inc.sample.php` and rename it to `config.inc.php`
+5. Now, go back to where you extracted RosarioSIS files. Rename the `config.inc.sample.php` file to `config.inc.php`.
 
 
 6. Open the `config.inc.php` file and edit as follows (replace the database name, user and password with your own):
