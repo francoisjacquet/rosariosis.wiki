@@ -1,4 +1,4 @@
-Note: Below we are going to open PHP files. You may want to install [Notepad++](https://notepad-plus-plus.org/) first to get syntax highlighting for these files.
+Note: Below we are going to edit PHP files. You may want to install [Notepad++](https://notepad-plus-plus.org/) first to get syntax highlighting for these files.
 
 ## Check for PostgreSQL
 
