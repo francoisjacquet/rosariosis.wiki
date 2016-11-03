@@ -12,6 +12,8 @@ Translations: [french / français](https://www.rosariosis.org/fr/) & [spanish / 
 
 * [How to install RosarioSIS on **Windows**](https://github.com/francoisjacquet/rosariosis/wiki/How-to-install-RosarioSIS-on-Windows)
 
+* [How to install RosarioSIS on **cPanel**](https://github.com/francoisjacquet/rosariosis/wiki/How-to-install-RosarioSIS-on-cPanel)
+
 * [Quick **Setup** Guide](https://github.com/francoisjacquet/rosariosis/wiki/Quick-Setup-Guide)
 
 * [**Tips** & Did you Knows](https://github.com/francoisjacquet/rosariosis/wiki/Tips-&-Did-you-Knows)
