@@ -139,6 +139,8 @@ If you experience the following **error**: `permission denied for relation confi
    ![cPanel_Add_user_to_PostgreSQL_database](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/16_cPanel_Add_user_to_PostgreSQL_database.png)
 
 
+Errors, blank screen? Troubleshoot issues by going to `http://rosariosis.yourdomain.com/diagnostic.php`
+
 Login with username `admin` and password `admin`.
 
 Enjoy!
