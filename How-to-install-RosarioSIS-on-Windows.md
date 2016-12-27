@@ -109,12 +109,12 @@ Note: For other configuration options, you may refer to the [INSTALL.md](https:/
 
 ## Enter RosarioSIS
 
-Access RosarioSIS at ´http://localhost:8080/rosariosis/](http://localhost:8080/rosariosis/)
+Access RosarioSIS at [http://localhost:8080/rosariosis/](http://localhost:8080/rosariosis/)
 
 Login with username `admin` and password `admin`.
 
 Enjoy!
 
-Errors, blank screen? Diagnostic your installation by going to )http://localhost:8080/rosariosis/diagnostic.php](http://localhost:8080/rosariosis/diagnostic.php)
+Errors, blank screen? Diagnostic your installation by going to [http://localhost:8080/rosariosis/diagnostic.php](http://localhost:8080/rosariosis/diagnostic.php)
 
 You can continue with the [Quick Setup Guide](https://www.rosariosis.org/quick-setup-guide/).
