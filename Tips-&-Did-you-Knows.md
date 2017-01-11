@@ -39,6 +39,8 @@ Teachers can set their own grading scale if allowed (_Grades > Configuration_).
 
 Administrator:
 --------------
+Consult the [**Helpful Tips PDF for RosarioSIS**](https://www.rosariosis.org/wp-content/uploads/2015/01/RosarioSIS_Helpful_Tips.pdf).
+
 Share your school events via the Calendar.
 
 Administrators can easily limit the visibility of Portal Notes to the students or the teachers.
