@@ -57,7 +57,11 @@ Easily create new fields and tabs to track *psychological* information for examp
 
 New **profiles** can be created, for example for the school nurse to only access the Medical profiles of the students (_Users > Profiles_).
 
-Easily create parents accounts based on the students contact information and notify them by email (_Students > Create Parents_).
+To create **Parent** accounts, you have 3 options:
+- Create accounts manually (_Users &gt; Add a User_, select "Parent" as Profile).
+- Activate the "Create User Account" functionality (in _School Setup &gt; School Configuration_). Parents can then create their own account. You will have to manually activate their account (first created with the "No Access" profile).
+- Create Parent users using the student contacts (see _Students &gt; Student Info &gt; Addresses & Contacts_ tab). You can do this using the _Students &gt; Create Parent Users_ program.
+
 
 Manage more than one school, with shared teachers, all within the same instance of RosarioSIS (_School Setup > Add a School / Copy School_).
 
