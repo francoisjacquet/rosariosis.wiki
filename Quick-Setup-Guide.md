@@ -246,3 +246,7 @@ You are invited to browse RosarioSIS with these different profiles.
 For security reasons, remember to **change the default usernames and passwords**!
 
 ### You have completed RosarioSIS setup and it is now ready for use!
+
+[» Tips & Did you Knows](https://github.com/francoisjacquet/rosariosis/wiki/Tips-&-Did-you-Knows)
+
+[» Get email Support](https://www.rosariosis.org/services/)
