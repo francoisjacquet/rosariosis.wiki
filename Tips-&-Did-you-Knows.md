@@ -4,28 +4,28 @@ Translations in french & spanish: [Astuces & Le saviez-vous](https://www.rosario
 
 Parent:
 -------
-Parents can view the absences and grades of their child in **real-time**.
+Parents can consult their child's absences and grades in **real-time**.
 
 Parents get alerted when their child's food service balance is getting low.
 
 
 Student:
 --------
-Students can view their upcoming assignments in the Calendar.
+Students can consult their upcoming assignments in the Calendar.
 
 Setup polls for your students to rate their teachers at the end of school year (_School Setup > Portal Polls_).
 
 Students can easily print their **time table** (_Scheduling > Print Schedules_).
 
-Your school restaurant / cafeteria chef can publish the menus of the month (_Food Service > Daily Menus_).
+Your school restaurant / cafeteria chef can post the menus (_Food Service > Daily Menus_).
 
 Teacher:
 --------
-Teachers can only see the students in their class.
+Teachers can only access the students in their class.
 
 Teachers can print **facebooks** at the beginning of the school year to visually remember students (_Scheduling > Print Class Pictures_).
 
-When taking Attendance, the teacher can pass the mouse over the student's name to see his photo.
+When taking Attendance or entering Grades, teachers can pass the mouse over the student's name to see his photo.
 
 Teachers can only take attendance within a certain number of days before and after the school day (_School Setup > School Configuration > Attendance_).
 
@@ -33,7 +33,7 @@ Teachers can set **default points** to their Assignments, for easy grade taking.
 
 Teachers can enter an asterisk (*) in the gradebook to excuse a student (_Grades > Grades_).
 
-Teachers can easily **share their comments** over a student (_Students > Student Info > Comments tab_).
+Teachers can easily **share their comments** on a student (_Students > Student Info > Comments tab_).
 
 Teachers can set their own grading scale if allowed (_Grades > Configuration_).
 
@@ -43,9 +43,9 @@ Consult the [**Helpful Tips PDF for RosarioSIS**](https://www.rosariosis.org/wp-
 
 Share your school events via the Calendar.
 
-Administrators can easily limit the visibility of Portal Notes to the students or the teachers.
+Administrators can easily limit the visibility of Portal Notes to students or teachers only.
 
-Embed **Youtube videos** or attach **Word** / **Excel** documents to Portal Notes, for better communication with the students.
+Embed **Youtube videos** or attach **Word** / **Excel** documents to Portal Notes, for better communication with students.
 
 Get the **upcoming birthdays** list in one click (_Students > Advanced Report_).
 
@@ -63,13 +63,13 @@ To create **Parent** accounts, you have 3 options:
 - Create Parent users using the student contacts (see _Students &gt; Student Info &gt; Addresses & Contacts_ tab). You can do this using the _Students &gt; Create Parent Users_ program.
 
 
-Manage more than one school, with shared teachers, all within the same instance of RosarioSIS (_School Setup > Add a School / Copy School_).
+Manage more than one school (a school district), with shared teachers, all within the same instance of RosarioSIS (_School Setup > Add a School / Copy School_).
 
 You can create **multiple calendars**, each one with its own school days. You can then associate the right calendar to distinct course periods or categories of students.
 
 RosarioSIS can handle a school calendar made of numbered days. For example, with a school week of 3 days (day 1, day 2, day 3).
 
-RosarioSIS is flexible: you can setup the Marking Periods to have 4 semesters and 12 quarters.
+RosarioSIS is flexible: you can setup Marking Periods to have 4 semesters and 12 quarters.
 
 You have a course period that runs only on certain days, without a weekly pattern? **Block periods** instead of classical school Periods can be setup (_School Setup > Periods_). Then, just select which days has the block in the Calendar. Finally, a course period can be associated to that block.
 
