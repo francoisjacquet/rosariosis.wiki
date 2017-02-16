@@ -100,6 +100,9 @@ $DatabaseName = 'rosariosis';
 $pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
 
 $wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
+
+// Optional: activate other languages; here, for Spanish & French:
+$RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
 ```
 
 5. Save the `config.inc.php` file
