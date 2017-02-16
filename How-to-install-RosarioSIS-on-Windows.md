@@ -90,19 +90,19 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 2. Copy and paste the `config.inc.sample.php` file and rename it to `config.inc.php`
 
 3. Open the `config.inc.php` file and edit as follows:
-```php
-$DatabaseUsername = 'postgres';
+   ```php
+   $DatabaseUsername = 'postgres';
 
-$DatabasePassword = 'root';
+   $DatabasePassword = 'root';
 
-$DatabaseName = 'rosariosis';
+   $DatabaseName = 'rosariosis';
 
-$pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
+   $pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
 
-$wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
+   $wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
 
-// Optional: activate other languages; here, for Spanish & French:
-$RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
+   // Optional: activate other languages; here, for Spanish & French:
+   $RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
 ```
 
 5. Save the `config.inc.php` file
