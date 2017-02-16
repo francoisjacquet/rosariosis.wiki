@@ -57,6 +57,8 @@ Your (shared) hosting provider should provide you with PostgreSQL databases. Che
    
    $DatabaseName = 'rosario_sisdb';
    
+   // Optional: activate other languages; here, for Spanish & French:
+   $RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
    ```
 
 7. Save the `config.inc.php` file
