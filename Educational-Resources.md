@@ -18,3 +18,4 @@
 
 [![WikiToLearn](http://www.wikitolearn.org/logobig.png)](http://www.wikitolearn.org/ 'WikiToLearn, collaborative textbooks') Italian, English
 
+[![special The MagPi Educator’s Edition, the issue for teachers and educators interested in Raspberry Pi and computer science.](https://www.raspberrypi.org/wp-content/uploads/2014/10/J004970_RPi_Edu_web_advert-02-NO-BUTTON.jpg) Raspberry Pi Magazine, Educator's edition](https://www.raspberrypi.org/education/magpi-educators-edition/) English
