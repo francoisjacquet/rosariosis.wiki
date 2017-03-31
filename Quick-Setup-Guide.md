@@ -73,8 +73,6 @@ School Periods Setup
 
 Navigate to _School Setup > Periods_ using the menu. The School Periods define how you will divide a school day into periods of time. Create and setup here all the Periods that are in use in your school.
 
-The **Used for Attendance** checkbox will determine if teachers will take attendance for the Period when that Period is associated to one of their courses.
-
 The **Length (minutes)** option will be used to calculate the students daily attendance, in concordance with the **Minutes in a Full School Day** option set in the _School Configuration_ program.
 
 Grade Levels Setup
