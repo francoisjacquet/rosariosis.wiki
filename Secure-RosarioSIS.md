@@ -20,7 +20,8 @@ Here is the list of files which contain the version number of RosarioSIS, in cas
 Be careful when you update RosarioSIS. If you overwrite the files, the above files will be accessible again!
 
 
-Change the usernames and passwords of the default set of users (_admin_, _teacher_, _student_, _parent_) and adopt a [password policy](https://www.sans.org/security-resources/policies/Password_Policy.pdf).
+## Password
+Change the default usernames and passwords (_admin_, _teacher_, _student_, _parent_) and adopt a [password policy](https://www.sans.org/security-resources/policies/Password_Policy.pdf).
 
 ## php.ini
 
