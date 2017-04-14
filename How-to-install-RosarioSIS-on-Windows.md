@@ -90,7 +90,7 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 2. Copy and paste the `config.inc.sample.php` file and rename it to `config.inc.php`
 
 3. Open the `config.inc.php` file and edit as follows:
-   ```php
+```php
    $DatabaseUsername = 'postgres';
 
    $DatabasePassword = 'root';
