@@ -69,7 +69,7 @@ To add an **Event** to a calendar day, click the **+** icon. Enter the event **T
 School Periods Setup
 --------------------
 
-![School Periods Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Periods_Setup.png)
+![School Periods Setup](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_School_Periods_Setup.png?1)
 
 Navigate to _School Setup > Periods_ using the menu. The School Periods define how you will divide a school day into periods of time. Create and setup here all the Periods that are in use in your school.
 
