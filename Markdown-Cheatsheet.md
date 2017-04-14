@@ -9,12 +9,11 @@ This is intended as a quick reference and showcase. For more complete info, see 
 [Code](#code)  
 [Tables](#tables)  
 [Blockquotes](#blockquotes)  
-[Inline HTML](#html)  
-[Horizontal Rule](#hr)  
-[Line Breaks](#lines)  
-[Youtube videos](#videos)  
+[Inline HTML](#inline-html)  
+[Horizontal Rule](#horizontal-rule)  
+[Line Breaks](#line-breaks)  
+[Youtube videos](#youtube-videos)  
 
-<a name="headers"/>
 ## Headers
 
 ```no-highlight
@@ -49,7 +48,6 @@ Alt-H1
 Alt-H2
 ------
 
-<a name="emphasis"/>
 ## Emphasis
 
 ```no-highlight
@@ -71,7 +69,7 @@ Combined emphasis with **asterisks and _underscores_**.
 Strikethrough uses two tildes. ~~Scratch this.~~
 
 
-<a name="lists"/>
+
 ## Lists
 
 (In this example, leading and trailing spaces are shown with with dots: ⋅)
@@ -112,7 +110,7 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 - Or minuses
 + Or pluses
 
-<a name="links"/>
+
 ## Links
 
 There are two ways to create links.
@@ -163,7 +161,7 @@ Some text to show that the reference links can follow later.
 [1]: http://slashdot.org
 [link text itself]: http://www.reddit.com
 
-<a name="images"/>
+
 ## Images
 
 ```no-highlight
@@ -188,7 +186,7 @@ Reference-style:
 
 [logo]: https://github.com/francoisjacquet/rosariosis/blob/mobile/assets/themes/WPadmin/logo.png "Logo Title Text 2"
 
-<a name="code"/>
+
 ## Code
 
 Code blocks.
@@ -215,7 +213,6 @@ But let's throw in a <b>tag</b>.
 ```
 
 
-<a name="tables"/>
 ## Tables
 
 Tables aren't part of the core Markdown spec, but they are part of Github Flavored Markdown and *RosarioSIS* supports them. They are an easy way of adding tables to your email -- a task that would otherwise require copy-pasting from another application.
@@ -254,7 +251,7 @@ Markdown | Less | Pretty
 *Still* | `renders` | **nicely**
 1 | 2 | 3
 
-<a name="blockquotes"/>
+
 ## Blockquotes
 
 ```no-highlight
@@ -273,7 +270,7 @@ Quote break.
 
 > This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote. 
 
-<a name="html"/>
+
 ## Inline HTML
 
 You can also use raw HTML in your Markdown, and it'll mostly work pretty well. 
@@ -296,7 +293,7 @@ You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
 
-<a name="hr"/>
+
 ## Horizontal Rule
 
 ```
@@ -329,7 +326,7 @@ ___
 
 Underscores
 
-<a name="lines"/>
+
 ## Line Breaks
 
 My basic recommendation for learning how line breaks work is to experiment and discover -- hit &lt;Enter&gt; once (i.e., insert one newline), then hit it twice (i.e., insert two newlines), see what happens. You'll soon learn to get what you want. The "Preview" button is your friend. 
@@ -354,7 +351,7 @@ This line is only separated by a single newline, so it's a separate line in the 
 
 (Technical note: *RosarioSIS* uses Github Flavored Markdown line breaks, so there's no need to use MD's two-space line breaks.)
 
-<a name="videos"/>
+
 ## Youtube videos
 
 They can't be added directly but you can add an image with a link to the video like this:
