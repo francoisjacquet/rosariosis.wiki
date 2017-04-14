@@ -1,6 +1,6 @@
-[Fiche technique (français)](https://www.rosariosis.org/fr/technical-specifications/).
+[Fiche technique](https://www.rosariosis.org/fr/technical-specifications/) (français)
 
-[Especificaciones Técnicas (español)](https://www.rosariosis.org/en/technical-specifications/).
+[Especificaciones Técnicas](https://www.rosariosis.org/en/technical-specifications/) (español)
 
 RosarioSIS is powered by popular web technologies and complies with the latest standards.
 Lightweight & fast, this web application can adapt to many use cases, cultures and devices.
