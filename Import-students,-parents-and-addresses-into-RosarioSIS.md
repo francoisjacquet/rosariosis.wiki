@@ -1,6 +1,6 @@
-To import a students database from a **CSV or Excel file**, you can use the [Students Import module](https://www.rosariosis.org/students-import-module/).
+To import a students database from a **CSV or Excel file**, you can use the [**Students Import module**](https://www.rosariosis.org/students-import-module/).
 
-If you plan to **manually** import a students database into RosarioSIS, here are the tables you should insert into:
+If you instead plan to **manually** import a students database into RosarioSIS, here are the tables you should insert into:
 _students_, _student_enrollment_
 
 If you will use the Food Service module, do not forget the following two tables:
