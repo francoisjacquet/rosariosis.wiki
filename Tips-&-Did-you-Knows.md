@@ -1,6 +1,8 @@
-#Tips & Did you knows for Administrators, Teachers, Students & Parents
+# Tips & Did you knows for Administrators, Teachers, Students & Parents
 
 Translations in french & spanish: [Astuces & Le saviez-vous](https://www.rosariosis.org/fr/tips-did-you-knows/) & [Trucos & Sabía usted que](https://www.rosariosis.org/es/tips-did-you-knows/)
+
+RosarioSIS as **Android & iOs app**: use Chrome or Safari's "Add to homescreen" menu. 
 
 Parent:
 -------
