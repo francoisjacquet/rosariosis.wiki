@@ -88,6 +88,8 @@ Easily **group** students to later schedule them by group:
 - Assign the groups in bulk via the _Students > Group Assign Student Info_ program.
 - Add the "Group" field to the Find a Student screen via the _Users > My Preferences > Student Fields_ program
 
+Let Students add their own Class Requests: check the "Can Edit" box for the _Scheduling > Requests_ program in _Users > Profiles_.
+
 Self registered students are not automatically enrolled, yet they cannot login. You can **enrolled them in group** using the _Students > Group Assign Student Info_ program. After having _Included Inactive Students_ in your search, fill in the _Attendance Start Date this School Year_ field.
 
 Administrators can easily share links within the **Resources** module.
