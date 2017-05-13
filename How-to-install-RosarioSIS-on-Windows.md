@@ -97,6 +97,7 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 
    $DatabaseName = 'rosariosis';
 
+   // Note: we use slashes "/" instead of antislashes as directory separators.
    $pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
 
    $wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
