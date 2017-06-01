@@ -1,5 +1,7 @@
 Spanish: [Guía de Configuración Rápida](https://www.rosariosis.org/es/quick-setup-guide/)
 
+French: [Gude de Configuracion Rapide](https://www.rosariosis.org/fr/quick-setup-guide/)
+
 Login to RosarioSIS
 -------------------
 
