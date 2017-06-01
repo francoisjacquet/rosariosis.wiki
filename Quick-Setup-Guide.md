@@ -75,6 +75,8 @@ Navigate to _School Setup > Periods_ using the menu. The School Periods define h
 
 The **Length (minutes)** option will be used to calculate the students daily attendance, in concordance with the **Minutes in a Full School Day** option set in the _School Configuration_ program.
 
+**Blocks** can be used to define irregular periods which happens on specific days. See the _Calendars_ program for setup.
+
 Grade Levels Setup
 ------------------
 
