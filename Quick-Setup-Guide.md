@@ -14,7 +14,7 @@ Handbooks / User Manuals
 
 ![Resources Handbooks](http://www.rosariosis.org/wp-content/uploads/2015/04/Quick_Setup_Guide/RosarioSIS_Resources_Handbooks.png)
 
-First, we are going to print / generate the **Administrator Handbook** PDF. You can access this page using the left menu within RosarioSIS and navigating to _Resources > Resources_. Then, click the link associated to **Print Handbook**. To generate User Guides for other profiles, login as a teacher, parent or student and repeat the same steps. You can [consult sample User Manuals here](https://www.rosariosis.org/documentation/).
+First, we are going to print / generate the **Administrator Handbook** PDF. You can access this page using the left menu within RosarioSIS and navigating to _Resources > Resources_. Then, click the link associated to **Print Handbook**. To generate User Guides for other profiles, login as a teacher, parent or student and repeat the same steps. You can [consult sample User Manuals here](https://www.rosariosis.org/documentation/#user-manual).
 
 School Information
 ------------------
