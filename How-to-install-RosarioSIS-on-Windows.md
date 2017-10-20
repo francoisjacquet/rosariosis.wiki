@@ -13,7 +13,7 @@ Install:
 
 2. Next, install under the `C:\wappstack` folder
 
-3. Next, change the port to `8080`
+3. Next, change the port to `8080` if necessary
 
 4. Next, change the SSL port if necessary
 
@@ -33,7 +33,7 @@ to get `extension=php_gettext.dll`
 
 5. Save the `php.ini` file
 
-Restart Apache Web Server using the **Bitnami WAPPStack Manager** tool, under _Manage Servers_ tab.
+6. Restart Apache Web Server using the **Bitnami WAPPStack Manager** tool, under _Manage Servers_ tab.
 
 You can now access your local server at [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
 
