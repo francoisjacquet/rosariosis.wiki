@@ -13,7 +13,7 @@ Install:
 
 2. Next, install under the `C:\wappstack` folder
 
-3. Next, you _may_ have to change the Apache port number to `8080`. If so, you will later have to append `:8080` to the URLs to access you webserver.
+3. Next, you _may_ have to change the Apache port number to `8080`. If so, you will have to append `:8080` to URLs: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
 
 4. Next, enter `root` as postgres password (or the password of your choice, but be sure to note it down)!
 
