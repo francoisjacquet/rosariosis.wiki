@@ -13,11 +13,9 @@ Install:
 
 2. Next, install under the `C:\wappstack` folder
 
-3. Next, change the port to `8080` if necessary
+3. Next, you _may_ have to change the Apache port number to `8080`. If so, you will later have to append `:8080` to the URLs to access you webserver.
 
-4. Next, change the SSL port if necessary
-
-5. Next, enter `root` as postgres password
+4. Next, enter `root` as postgres password (or the password of your choice, but be sure to note it down)!
 
 ## Activate the PHP gettext extension
 
@@ -35,7 +33,7 @@ to get `extension=php_gettext.dll`
 
 6. Restart Apache Web Server using the **Bitnami WAPPStack Manager** tool, under _Manage Servers_ tab.
 
-You can now access your local server at [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+You can now access your local server at [http://127.0.0.1/](http://127.0.0.1/)
 
 
 # Install wkhtmltopdf
@@ -53,7 +51,7 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 
 ## Import the database
 
-1. Enter **phpPgAdmin** at [http://127.0.0.1:8080/phppgadmin](http://127.0.0.1:8080/phppgadmin)
+1. Enter **phpPgAdmin** at [http://127.0.0.1/phppgadmin](http://127.0.0.1/phppgadmin)
 
 2. Click on _PostgreSQL_
 
@@ -113,12 +111,12 @@ Note: For other configuration options, you may refer to the [INSTALL.md](https:/
 
 ## Enter RosarioSIS
 
-Access RosarioSIS at [http://localhost:8080/rosariosis/](http://localhost:8080/rosariosis/)
+Access RosarioSIS at [http://127.0.0.1/rosariosis/](http://127.0.0.1/rosariosis/)
 
 Login with username `admin` and password `admin`.
 
 Enjoy!
 
-Errors, blank screen? Troubleshoot issues by going to [http://localhost:8080/rosariosis/diagnostic.php](http://127.0.0.1:8080/rosariosis/diagnostic.php)
+Errors, blank screen? Troubleshoot issues by going to [http://localhost:8080/rosariosis/diagnostic.php](http://127.0.0.1/rosariosis/diagnostic.php)
 
 You can continue with the [Quick Setup Guide](https://www.rosariosis.org/quick-setup-guide/).
