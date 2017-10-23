@@ -117,6 +117,6 @@ Login with username `admin` and password `admin`.
 
 Enjoy!
 
-Errors, blank screen? Troubleshoot issues by going to [http://localhost:8080/rosariosis/diagnostic.php](http://127.0.0.1/rosariosis/diagnostic.php)
+Errors, blank screen? Troubleshoot issues by going to [http://127.0.0.1/rosariosis/diagnostic.php](http://127.0.0.1/rosariosis/diagnostic.php)
 
 You can continue with the [Quick Setup Guide](https://www.rosariosis.org/quick-setup-guide/).
