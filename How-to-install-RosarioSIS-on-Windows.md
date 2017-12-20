@@ -119,4 +119,8 @@ Enjoy!
 
 Errors, blank screen? Troubleshoot issues by going to [http://127.0.0.1/rosariosis/diagnostic.php](http://127.0.0.1/rosariosis/diagnostic.php)
 
+### Emails
+
+RosarioSIS cannot send emails from Windows. Install and configure the [Email SMTP plugin](https://www.rosariosis.org/email-smtp-plugin/) so RosarioSIS can use your email account to relay emails.
+
 You can continue with the [Quick Setup Guide](https://www.rosariosis.org/quick-setup-guide/).
