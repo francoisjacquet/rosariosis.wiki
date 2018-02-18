@@ -1,64 +1,61 @@
-Let's say you have RosarioSIS installed on your computer.
+Once RosarioSIS is installed on your computer.
+
+![Poedit icon](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Poedit_1.5_icon.svg/210px-Poedit_1.5_icon.svg.png)
 
 1. Download and install [Poedit](http://www.poedit.net/index.php).
 
-2. Launch Poedit and Create new translation.
+2. Open Poedit and click _Create new translation_.
 
-3. Open one of the _rosariosis.po_ files of the existing translations under the _/locale_ folder.
+3. Open the `rosariosis.po` file of an existing translation under the `locale/` folder, or the `rosariosis.pot` file in the `locale/en_US.utf8/LC_MESSAGES/` folder.
 
-4. Enter the language of the translation.
+4. Select the language for your translation.
 
-5. Save the new _rosariosis.po_ translation file under the _/locale_ folder. You should create 2 sub-folders following this template (example for a spanish translation):
+5. Save the new `rosariosis.po` translation file under the `locale/` folder. You should create 2 sub-folders following this template (example for _Spanish_ translation):
 ``
-/locale/es_ES.utf8/LC_MESSAGES/rosariosis.po
+locale/es_ES.utf8/LC_MESSAGES/rosariosis.po
 ``
 
-6. Still in Poedit, open the _Catalog > Properties > Sources paths_ menu.
+6. You can start translating.
 
-7. Verify the Base path is pointing to your RosarioSIS installation.
 
-8. You can start translating.
+**Note**: the bubble icon on the left side of a string indicates there is a _Comment_, generally containing the context or meaning of the original string.
 
-9. Note the bubble icon on the left side of a string indicates there is a _Comment_, generally containing the context or the meaning of the original string.
-
-10. Please consider a few rules when translating: RosarioSIS contains education related vocabulary. Please try to always translate a term the same way. For example, in spanish, _grade_ could be translated as _nota_ or _calificación_. Please choose one of the two terms to keep consistency. Also do not forget to keep the HTML tags intact (``<b></b> <i></i> <BR />``), and the PHP variables (``$variable``) and type specifiers (decimal number ``%d``, string ``%s``) too!
+Please consider these rules when translating: RosarioSIS contains education related vocabulary. Please try to always translate a term the same way. For example, in spanish, _grade_ could be translated to _nota_ or _calificación_. Please choose one of the two terms to keep consistency. Also, please leave HTML tags (``<b></b> <i></i> <BR />``), PHP variables (``$variable``) and type specifiers (decimal number ``%d``, string ``%s``) untouched!
 
 
 Activating your translation in RosarioSIS
-----------------------------
+-----------------------------------------
 
-Let's say you have your translation ready.
+Once your translation is ready, to have the flag of your translation show up on the login screen:
 
-RosarioSIS, to show up the flag of your translation on the login screen needs two things:
-
-1. Add the locale name to the _config.inc.php_ file (_es_ES.utf8_ corresponds to the folder containing the spanish translation):
+1. Add the locale name to the `config.inc.php` file (_es_ES.utf8_ is to the folder containing the Spanish translation):
 
 ``
 $RosarioLocales = array('en_US.utf8', 'es_ES.utf8');
 ``
 
-2. Add and rename the flag image corresponding to your translation to the folder _assets/flags/_ of RosarioSIS:
+2. Add your country flag image to the `assets/flags/` folder:
 
 ``
 assets/flags/es_ES.utf8.png
 ``
 
-You will find more flags at this location: http://www.customicondesign.com/free-icons/flag-icon-set/all-in-one-country-flag-icon-set/
+You will find more flags here: http://www.customicondesign.com/free-icons/flag-icon-set/all-in-one-country-flag-icon-set/
 
 
-Translate the help
-----------------------------
+Translate help texts
+--------------------
 
-The English help texts, contained in the file [_Help_en.php_](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) are translatable to. Simply edit the file with [Notepad++](http://notepad-plus-plus.org/) for example and translate. Then, save it following this example: for a Spanish translation, save to _Help_es.php_. Then test if the inline help is displayed in your language. Please keep the HTML tags intact (``<p></p> <i></i>``).
+The English help texts, contained in the [`Help_en.php`](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) file can be translated too. Edit this file with a text editor like [Notepad++](http://notepad-plus-plus.org/). Then, save it with your language code: for a Spanish translation, save to `Help_es.php`. The inline help should now display help texts in your language. Please keep HTML tags untouched (``<p></p> <i></i>``).
 
 
-Submit your translation to the RosarioSIS project
-----------------------------
+Submit a translation to the RosarioSIS project
+----------------------------------------------
 
-Let's say you have your translation working and you would like to share it to the RosarioSIS community.
+Once your translation is ready and working, you can share it to the RosarioSIS community.
 
-1. Verify you have the latest RosarioSIS version installed: https://github.com/francoisjacquet/rosariosis/releases
+1. Check you have the latest RosarioSIS version installed: https://github.com/francoisjacquet/rosariosis/releases
 
-2. If not, maybe new strings to translate have been added since then. After installing the new version, _Update_ your translation with Poedit and translate the new strings.
+2. New strings may have been added. After upgrading RosarioSIS, _Update_ your translation with Poedit and translate new strings.
 
-3. Send the files (_rosariosis.po_, _rosariosis.mo_, the flag image) and the name of the locale to the email you will find at https://www.rosariosis.org/
+3. Send your files (`rosariosis.po`, `rosariosis.mo`, flag image) along with the locale code to https://www.rosariosis.org/ or open a [Pull Request](https://help.github.com/articles/using-pull-requests/) on GitHub.
