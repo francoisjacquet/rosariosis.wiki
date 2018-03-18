@@ -1,8 +1,6 @@
 Moodle 2.6+ instructions
 ------------------------
 
-**Warning: a bug related to Moodle 3.1 has been [reported here](https://tracker.moodle.org/browse/MDL-54808), it is fixed in RosarioSIS 2.9.3+.**
-
 1. Install [Moodle **2.6 or higher**](https://download.moodle.org/)
 
 
