@@ -41,6 +41,8 @@ Marking Periods Setup
 
 Navigate to _School Setup > Marking Periods_ using the menu. Here you can create as many Semesters and Quarters as you need.
 
+Even if you only need Semesters, RosarioSIS _requires_ Quarters to work well. For example, you can create 2 "quarters", one for **Continuous Assessment** and the other one for Semester **Exams**.
+
 Check the **Graded** checkbox to allow teachers and administrators to enter final grades for that marking period.
 
 Check the **Comments** checkbox to allow teachers and administrators to add comments to the final report card grades.
