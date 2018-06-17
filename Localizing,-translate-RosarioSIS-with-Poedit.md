@@ -28,7 +28,7 @@ Activating your translation in RosarioSIS
 
 Once your translation is ready, to have the flag of your translation show up on the login screen:
 
-1. Add the locale name to the `config.inc.php` file (_es_ES.utf8_ is to the folder containing the Spanish translation):
+1. Add the locale name to the `config.inc.php` file (_es_ES.utf8_ is the folder containing the Spanish translation):
 
 ``
 $RosarioLocales = array('en_US.utf8', 'es_ES.utf8');
@@ -46,13 +46,15 @@ You will find more flags here: http://www.customicondesign.com/free-icons/flag-i
 Translate help texts
 --------------------
 
-The English help texts, contained in the [`Help_en.php`](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) file can be translated too. Edit this file with a text editor like [Notepad++](http://notepad-plus-plus.org/). Then, save it with your language code: for a Spanish translation, save to `Help_es.php`. The inline help should now display help texts in your language. Please keep HTML tags untouched (``<p></p> <i></i>``).
+The English help texts, contained in the [`Help_en.php`](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) file can be translated too. Open the [`help.pot`](https://github.com/francoisjacquet/rosariosis/tree/mobile/locale/en_US.utf8/LC_MESSAGES) file or an existing `help.po` file in your `locale/` folder with Poedit.
+
+The inline help should now display help texts in your language. Please keep HTML tags untouched (``<p></p> <i></i>``).
 
 
-Submit a translation to the RosarioSIS project
-----------------------------------------------
+Submit your translation to the RosarioSIS project
+-------------------------------------------------
 
-Once your translation is ready and working, you can share it to the RosarioSIS community.
+Once your translation is ready, you can share it to the RosarioSIS community.
 
 1. Check you have the latest RosarioSIS version installed: https://github.com/francoisjacquet/rosariosis/releases
 
