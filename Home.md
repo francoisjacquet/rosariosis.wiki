@@ -1,5 +1,7 @@
 Welcome to the RosarioSIS wiki!
 
+RosarioSIS code is now hosted at [**GitLab**](https://gitlab.com/francoisjacquet/rosariosis)!
+
 Translations: [french / français](https://www.rosariosis.org/fr/) & [spanish / español](https://www.rosariosis.org/es/)
 
 [![RosarioSIS logo](http://www.rosariosis.org/wp-content/uploads/2013/02/rosariosis_logo2half.png)](https://www.rosariosis.org)
