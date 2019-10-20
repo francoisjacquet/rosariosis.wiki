@@ -25,30 +25,13 @@ Your (shared) hosting provider should provide you with PostgreSQL databases. Che
 
 5. Add a User to the Database. Click "Submit".
 
-6. Return to cPanel Home and enter **phpPgAdmin**.
-
-   ![phpPgAdmin](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/1_cPanel_PostgreSQL_databases_menu.png)
-
-7. Click on the database "sisdb" (for example `rosario_sisdb`).
-
-8. Then click on the "SQL" button and uncheck "Paginate results".
-
-   ![phpPgAdmin SQL tab Paginate results](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/4_phpPgAdmin_SQL_tab.png)
-
-
-9. Now, go back to where you extracted RosarioSIS files. Double click on the `rosariosis.sql` file to open it. Press `CTRL` + `A` to select all its content. Press `CTRL` + `C` to copy it.
-
-10. Now, go back to the "SQL" tab in phpPgAdmin. Paste the `rosariosis.sql` file content in the textarea box by pressing `CTRL` + `V`. Then click the "Execute" button.
-
-   ![phpPgAdmin SQL tab Paste rosariosis.sql](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/5_phpPgAdmin_SQL_tab.png)
-
 
 ## Generate the configuration file
 
-5. Now, go back to where you extracted RosarioSIS files. Rename the `config.inc.sample.php` file to `config.inc.php`.
+1. Now, go back to where you extracted RosarioSIS files. Rename the `config.inc.sample.php` file to `config.inc.php`.
 
 
-6. Open the `config.inc.php` file and edit as follows (replace the database name, user and password with your own):
+2. Open the `config.inc.php` file and edit as follows (replace the database name, user and password with your own):
 
    ```php
    $DatabaseUsername = 'rosario_sisuser';
@@ -61,9 +44,9 @@ Your (shared) hosting provider should provide you with PostgreSQL databases. Che
    $RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
    ```
 
-7. Save the `config.inc.php` file
+3. Save the `config.inc.php` file
 
-Note: For other configuration options, you may refer to the [INSTALL](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL#L33) file.
+Note: For other configuration options, you may refer to the [INSTALL](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/INSTALL.md#L33) file.
 
 
 
@@ -120,26 +103,18 @@ Note: For other configuration options, you may refer to the [INSTALL](https://gi
    ![Upload Files](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/10_Upload_Files.png)
 
 
+## Install Database
+
+Note: the `InstallDatabase.php` file is available since version 4.8.3. You can [download it](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/InstallDatabase.php) and upload it to your document root using the File Manager.
+
+1. Go to the following URL `http://rosariosis.yourdomain.com/InstallDatabase.php`
+
+2. If you get an error, please review sections related to [configuration file](#generate-the-configuration-file) and [database creation](#create-database).
 
 
 ## Enter RosarioSIS
 
 Access RosarioSIS at `http://rosariosis.yourdomain.com/`
-
-If you experience the following **error**: `permission denied for relation config`
-
-![RosarioSIS SQL relation config error](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/15_RosarioSIS_SQL_relation_config_error.png)
-
-1. Go to **cPanel**.
-
-2. Enter **PostgreSQL Databases**.
-
-   ![PostgreSQL Databases](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/1_cPanel_PostgreSQL_databases_menu.png)
-
-3. Then, in the "Add a User to a Database" section, select our `rosario_sisuser` user and our `rosario_sisdb` database. Click "Submit".
-
-   ![cPanel_Add_user_to_PostgreSQL_database](http://www.rosariosis.org/wp-content/uploads/2016/10/cpanel-tutorial/16_cPanel_Add_user_to_PostgreSQL_database.png)
-
 
 Errors, blank screen? Troubleshoot issues by going to `http://rosariosis.yourdomain.com/diagnostic.php`
 
@@ -149,5 +124,25 @@ Enjoy!
 
 
 
+## Install wkhtmltopdf (optional)
+
+This step may not work depending on your host OS. wkhtmltopdf will let you generate PDF from within RosarioSIS.
+
+1. Download wkhtmltopdf (generic for Linux _64bits_): https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.4/wkhtmltox-0.12.4_linux-generic-amd64.tar.xz
+
+2. Extract the `wkhtmltox-0.12.4_linux-generic-amd64.tar.xz` archive on your computer.
+
+3. From the File Manager, click the "Upload" button and then, in the new "Upload Files" window, select the `wkhtmltox/bin/wkhtmltopdf` file.
+
+4. Right click the `wkhtmltopdf` file and click "Change Permissions": check the "Execute" permissions for both _User_ and _Group_. Click "Change Permissions" button.
+
+5. Select the `config.inc.php` file, click the "Edit" button.
+
+6. Edit as follows. Replace `/home/public_html/rosariosis/wkhtmltopdf` with your actual wkhtmltopdf installation path:
+```php
+$wkhtmltopdfPath = '/home/public_html/rosariosis/wkhtmltopdf';
+```
+
+-----
 
 You can continue with the [Quick Setup Guide](http://www.rosariosis.org/quick-setup-guide/).
