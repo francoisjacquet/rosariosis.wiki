@@ -2,26 +2,13 @@ This article aims at giving security hints for RosarioSIS.
 
 ## PostgreSQL database
 
-Instead of creating the RosarioSIS database with the default _postgres_ user, first create a user that can login and create database. Then login with that user and create the RosarioSIS database so that the RosarioSIS user is its owner. So in case your RosarioSIS user password is discovered, the whole PostgreSQL server is not compromised.
+Instead of creating the RosarioSIS database with the default _postgres_ user, create a specific user. So in case your RosarioSIS user password is discovered, the whole PostgreSQL server is not compromised.
 
-If you have succesfully installed RosarioSIS on your production server:
-
-## Version number
-
-Here is the list of files which contain the version number of RosarioSIS, in case you would like to hide it:
-
-* [CHANGES.md](https://github.com/francoisjacquet/rosariosis/blob/mobile/CHANGES.md)
-* [COPYRIGHT](https://github.com/francoisjacquet/rosariosis/blob/mobile/COPYRIGHT#L3)
-* [INSTALL.md](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL.md)
-* [WHATSNEW.md](https://github.com/francoisjacquet/rosariosis/blob/mobile/WHATS_NEW.md)
-* [Warehouse.php](https://github.com/francoisjacquet/rosariosis/blob/mobile/Warehouse.php#L18)
-* [rosariosis.sql](https://github.com/francoisjacquet/rosariosis/blob/mobile/rosariosis.sql#L3510)
-
-Be careful when you update RosarioSIS. If you overwrite the files, the above files will be accessible again!
+If you have successfully installed RosarioSIS on your production server:
 
 
 ## Password
-Change the default usernames and passwords (_admin_, _teacher_, _student_, _parent_) and adopt a [password policy](https://www.sans.org/security-resources/policies/Password_Policy.pdf).
+Change the default usernames and passwords (_admin_, _teacher_, _student_, _parent_) and adopt a [password policy](https://www.sans.org/security-resources/policies/Password_Policy.pdf). You can set the minimum Password Strength from within RosarioSIS, _School > Configuration_.
 
 ## php.ini
 
@@ -42,13 +29,7 @@ session.hash_function = sha256
 
 ## Resources
 
-Here is a good set of **Apache** rules to block attacks: [**5G Blacklist 2013**](http://perishablepress.com/5g-blacklist-2013/)
-
-However, you should remove this line for RosarioSIS to work:
-
-``
-RewriteCond %{QUERY_STRING} (\\|\.\./|`|=\'$|=%27$) [NC,OR]
-``
+Here is a good set of **Apache** rules to block attacks: [**6G Blacklist 2019**](https://perishablepress.com/6g/)
 
 [WebSecTools](https://websectools.com/), protect your website.
 
