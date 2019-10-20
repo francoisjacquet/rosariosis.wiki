@@ -5,7 +5,7 @@ Note: Below we are going to open INI, SQL and PHP files. You may want to install
 
 Note: The **WAPP** acronym stands for Windows, Apache web server, PHP and PostgreSQL.
 
-Download [Bitnami WAPP stack version 5.4](https://toolslib.net/downloads/viewdownload/272-bitnami-wapp-stack/).
+Download [Bitnami WAPP stack version **5.4**](https://toolslib.net/downloads/viewdownload/272-bitnami-wapp-stack/). <sub>(Why 5.4? Because of this [gettext & PHP 5.5+ related bug](https://bugs.php.net/bug.php?id=66265) on Windows. Workarounds are welcome!)</sub>
 
 Install:
 
@@ -45,11 +45,11 @@ Install it under the `C:\wkhtmltopdf\` folder
 
 # Install RosarioSIS
 
-Download [RosarioSIS](https://github.com/francoisjacquet/rosariosis/releases)
+Download [RosarioSIS](https://www.rosariosis.org/download/)
 
 Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 
-## Import the database
+## Create database
 
 1. Enter **phpPgAdmin** at [http://127.0.0.1/phppgadmin](http://127.0.0.1/phppgadmin)
 
@@ -65,21 +65,6 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 
 7. Click _Create_
 
-8. Click `rosariosis` database
-
-9. Click on _SQL_
-
-10. Uncheck _Paginate Results_
-
-11. Go to `C:\wappstack\apache2\htdocs\rosariosis` using the File Explorer
-	
-12. And open the `rosariosis.sql` file
-
-13. Press `CTRL + A` and `CTRL + C` to copy the SQL commands
-
-14. Go back to phpPgAdmin and paste the SQL commands with `CTRL + V` in the text box.
-
-15. Click _Execute_
 
 ## Create the configuration file
 
@@ -88,25 +73,33 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 2. Copy and paste the `config.inc.sample.php` file and rename it to `config.inc.php`
 
 3. Open the `config.inc.php` file and edit as follows:
+
 ```php
-   $DatabaseUsername = 'postgres';
+$DatabaseUsername = 'postgres';
 
-   $DatabasePassword = 'root';
+$DatabasePassword = 'root';
 
-   $DatabaseName = 'rosariosis';
+$DatabaseName = 'rosariosis';
 
-   // Note: we use slashes "/" instead of antislashes as directory separators.
-   $pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
+// Note: we use slashes "/" instead of antislashes as directory separators.
+$pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
 
-   $wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
+$wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
 
-   // Optional: activate other languages; here, for Spanish & French:
-   $RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
+// Optional: activate other languages; here, for Spanish & French:
+$RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
 ```
 
 5. Save the `config.inc.php` file
 
 Note: For other configuration options, you may refer to the [INSTALL.md](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL.md#optional-variables) file.
+
+
+## Install database
+
+Access the `InstallDatabase.php` script at [http://127.0.0.1/rosariosis/InstallDatabase.php](http://127.0.0.1/rosariosis/InstallDatabase.php).
+
+<sub>Script available since RosarioSIS 4.8.3. You can download it from [here](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/InstallDatabase.php).</sub>
 
 
 ## Enter RosarioSIS
