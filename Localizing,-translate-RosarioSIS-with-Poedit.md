@@ -1,5 +1,7 @@
 Once RosarioSIS is installed on your computer.
 
+0. Check existing translations: [`locale/REFERENCE.md`](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/locale/REFERENCE.md)
+
 ![Poedit icon](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Poedit_1.5_icon.svg/210px-Poedit_1.5_icon.svg.png)
 
 1. Download and install [Poedit](http://www.poedit.net/index.php).
@@ -34,10 +36,10 @@ Once your translation is ready, to have the flag of your translation show up on 
 $RosarioLocales = array('en_US.utf8', 'es_ES.utf8');
 ``
 
-2. Add your country flag image to the `assets/flags/` folder:
+2. Add your country flag image to the `locale/` folder:
 
 ``
-assets/flags/es_ES.utf8.png
+locale/es_ES.utf8/flag.png
 ``
 
 You will find more flags here: http://www.customicondesign.com/free-icons/flag-icon-set/all-in-one-country-flag-icon-set/
@@ -46,7 +48,7 @@ You will find more flags here: http://www.customicondesign.com/free-icons/flag-i
 Translate help texts
 --------------------
 
-The English help texts, contained in the [`Help_en.php`](https://github.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) file can be translated too. Open the [`help.pot`](https://github.com/francoisjacquet/rosariosis/tree/mobile/locale/en_US.utf8/LC_MESSAGES) file or an existing `help.po` file in your `locale/` folder with Poedit.
+The English help texts, contained in the [`Help_en.php`](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/Help_en.php) file can be translated too. Open the [`help.pot`](https://gitlab.com/francoisjacquet/rosariosis/tree/mobile/locale/en_US.utf8/LC_MESSAGES) file or an existing `help.po` file in your `locale/` folder with Poedit.
 
 The inline help should now display help texts in your language. Please keep HTML tags untouched (``<p></p> <i></i>``).
 
@@ -56,8 +58,8 @@ Submit your translation to the RosarioSIS project
 
 Once your translation is ready, you can share it to the RosarioSIS community.
 
-1. Check you have the latest RosarioSIS version installed: https://github.com/francoisjacquet/rosariosis/releases
+1. Check you have the latest RosarioSIS version installed: https://gitlab.com/francoisjacquet/rosariosis/releases
 
 2. New strings may have been added. After upgrading RosarioSIS, _Update_ your translation with Poedit and translate new strings.
 
-3. Send your files (`rosariosis.po`, `rosariosis.mo`, flag image) along with the locale code to https://www.rosariosis.org/ or open a [Pull Request](https://help.github.com/articles/using-pull-requests/) on GitHub.
+3. Send your files (`rosariosis.po`, `rosariosis.mo`, flag image) along with the locale code to https://www.rosariosis.org/ or open a [Merge Request](https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html) on GitLab.
