@@ -105,8 +105,6 @@ Note: For other configuration options, you may refer to the [INSTALL](https://gi
 
 ## Install Database
 
-Note: the `InstallDatabase.php` file is available since version 4.8.3. You can [download it](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/InstallDatabase.php) and upload it to your document root using the File Manager.
-
 1. Go to the following URL `http://rosariosis.yourdomain.com/InstallDatabase.php`
 
 2. If you get an error, please review sections related to [configuration file](#generate-the-configuration-file) and [database creation](#create-database).
