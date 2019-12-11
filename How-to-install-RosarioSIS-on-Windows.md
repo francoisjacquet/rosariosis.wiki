@@ -1,4 +1,4 @@
-Note: Below we are going to open INI, SQL and PHP files. You may want to install [Notepad++](https://notepad-plus-plus.org/) first to get syntax highlighting for these files.
+Note: Below we are going to open INI and PHP files. You may want to install [Notepad++](https://notepad-plus-plus.org/) first to get syntax highlighting for these files.
 
 
 # Install Bitnami WAPP stack
@@ -98,8 +98,6 @@ Note: For other configuration options, you may refer to the [INSTALL.md](https:/
 ## Install database
 
 Access the `InstallDatabase.php` script at [http://127.0.0.1/rosariosis/InstallDatabase.php](http://127.0.0.1/rosariosis/InstallDatabase.php).
-
-<sub>Script available since RosarioSIS 4.8.3. You can download it from [here](https://gitlab.com/francoisjacquet/rosariosis/blob/mobile/InstallDatabase.php).</sub>
 
 
 ## Enter RosarioSIS
