@@ -5,7 +5,7 @@ Note: Below we are going to open INI and PHP files. You may want to install [Not
 
 Note: The **WAPP** acronym stands for Windows, Apache web server, PHP and PostgreSQL.
 
-Download [Bitnami WAPP stack version **5.4**](https://toolslib.net/downloads/viewdownload/272-bitnami-wapp-stack/). <sub>(Why 5.4? Because of this [gettext & PHP 5.5+ related bug](https://bugs.php.net/bug.php?id=66265) on Windows. Workarounds are welcome!)</sub>
+Download [Bitnami WAPP stack version 7.1](https://toolslib.net/downloads/viewdownload/272-bitnami-wapp-stack/).
 
 Install:
 
@@ -13,28 +13,32 @@ Install:
 
 2. Next, install under the `C:\wappstack` folder
 
-3. Next, you _may_ have to change the Apache port number to `8080`. If so, you will have to append `:8080` to URLs: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+3. Next, you _may_ have to change the Apache port number to `8080`. If so, you will have to append `:8080` to the URL: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
 
 4. Next, enter `root` as postgres password (or the password of your choice, but be sure to note it down)!
 
-## Activate the PHP gettext extension
-
-1. Go to `C:\wappstack\php` using the File Explorer
-
-2. Open the `php.ini` file
-
-3. Press `CTRL + F` and search for `gettext`
-
-4. Remove the semicolon on the following line:
-`;extension=php_gettext.dll`
-to get `extension=php_gettext.dll`
-
-5. Save the `php.ini` file
-
-6. Restart Apache Web Server using the **Bitnami WAPPStack Manager** tool, under _Manage Servers_ tab.
+5. Once installed, launch the Bitnami WAPP stack
 
 You can now access your local server at [http://127.0.0.1/](http://127.0.0.1/)
 
+## Recommended PHP configuration settings
+
+1. Go to `C:\wappstack\php` using the File Explorer
+
+2. Open the `php.ini` file  (right click and open with Notepad++)
+
+3. Edit the lines as follows (search with `CTRL + F`):
+```
+max_execution_time = 240
+max_input_vars = 4000
+memory_limit = 768M
+session.gc_maxlifetime = 3600
+extension=php_intl.dll
+```
+
+4. Save the `php.ini` file
+
+5. Restart Apache Web Server using the **Bitnami WAPPStack Manager** tool, under _Manage Servers_ tab.
 
 # Install wkhtmltopdf
 
@@ -70,9 +74,9 @@ Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
 
 1. Go to `C:\wappstack\apache2\htdocs\rosariosis` using the File Explorer
 
-2. Copy and paste the `config.inc.sample.php` file and rename it to `config.inc.php`
+2. Rename the `config.inc.sample.php` file to `config.inc.php`
 
-3. Open the `config.inc.php` file and edit as follows:
+3. Open the `config.inc.php` (right click and open with Notepad++) file and edit as follows:
 
 ```php
 $DatabaseUsername = 'postgres';
@@ -87,10 +91,10 @@ $pg_dumpPath = 'C:/wappstack/postgresql/bin/pg_dump.exe';
 $wkhtmltopdfPath = 'C:/wkhtmltopdf/bin/wkhtmltopdf.exe';
 
 // Optional: activate other languages; here, for Spanish & French:
-$RosarioLocales = array( 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' );
+$RosarioLocales = [ 'en_US.utf8', 'es_ES.utf8', 'fr_FR.utf8' ];
 ```
 
-5. Save the `config.inc.php` file
+4. Save the `config.inc.php` file
 
 Note: For other configuration options, you may refer to the [INSTALL.md](https://github.com/francoisjacquet/rosariosis/blob/mobile/INSTALL.md#optional-variables) file.
 
@@ -110,8 +114,16 @@ Enjoy!
 
 Errors, blank screen? Troubleshoot issues by going to [http://127.0.0.1/rosariosis/diagnostic.php](http://127.0.0.1/rosariosis/diagnostic.php)
 
-### Emails
+### Email
 
 RosarioSIS cannot send emails from Windows. Install and configure the [Email SMTP plugin](https://www.rosariosis.org/email-smtp-plugin/) so RosarioSIS can use your email account to relay emails.
 
-You can continue with the [Quick Setup Guide](https://www.rosariosis.org/quick-setup-guide/).
+## Quick Setup Guide
+
+You can continue with the [**Quick Setup Guide**](https://www.rosariosis.org/quick-setup-guide/).
+
+## Update RosarioSIS
+
+To update RosarioSIS:
+1. Download [RosarioSIS](https://www.rosariosis.org/download/)
+2. Extract the ZIP archive files to `C:\wappstack\apache2\htdocs\rosariosis`
